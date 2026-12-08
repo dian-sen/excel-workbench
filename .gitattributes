@@ -1,0 +1,9 @@
+# Preserve exact release bytes and SHA256 values across Git checkouts.
+* -text
+*.xlsx binary
+*.xlsm binary
+*.xls binary
+*.exe binary
+*.dll binary
+*.nupkg binary
+*.zip binary

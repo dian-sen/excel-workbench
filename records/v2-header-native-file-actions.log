@@ -1,0 +1,30 @@
+2026-12-06T04:35:11.3570779+08:00 START pid=27248 Apartment=STA OS=Microsoft Windows NT 10.0.19045.0 CLR=4.0.30319.42000
+2026-12-06T04:35:11.3744465+08:00 BASELINE-BINARY-PROVENANCE-ONLY (not loaded) <workspace>\artifacts\v2-header-dev\x64\ExcelWorkbench.exe
+2026-12-06T04:35:11.3744465+08:00 MODE frozen current src closure, not delivery EXE binary-level test; CLR trust policy unchanged
+2026-12-06T04:35:11.3754475+08:00 ASSEMBLY NativeFileActionsSourceProbe, Version=2.2.0.0, Culture=neutral, PublicKeyToken=null MVID=54ed90ce-8688-44af-9748-21c481d9a841
+2026-12-06T04:35:12.0376145+08:00 OWNER hwnd=7014362
+2026-12-06T04:35:12.0395961+08:00 PASS owner is STA
+2026-12-06T04:35:12.0476390+08:00 STAGE save-invalid-old-path previous=<workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\invalid<NUL>old.xlsx
+2026-12-06T04:35:31.1246651+08:00 NATIVE-DIALOG stage=save-invalid-old-path hwnd=3279358 pid=27248 owner=7014362 title=另存结果（不会改动原文件）
+2026-12-06T04:35:36.2274011+08:00 FILENAME value=<workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\原生 中文 空格 验证 27248\选择结果 中文 空格.xlsx ownPID=27248
+2026-12-06T04:35:36.3065515+08:00 CAPTURE <workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\save-invalid-old-path.png
+2026-12-06T04:35:36.3075499+08:00 ACTION Save ownPID=27248 automationId=1
+2026-12-06T04:35:36.6514140+08:00 PASS save-invalid-old-path: exact Chinese/space .xlsx path returned: <workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\原生 中文 空格 验证 27248\选择结果 中文 空格.xlsx
+2026-12-06T04:35:36.6514140+08:00 RETURN save-invalid-old-path result=<workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\原生 中文 空格 验证 27248\选择结果 中文 空格.xlsx
+2026-12-06T04:35:36.6522259+08:00 STAGE cancel-missing-old-directory previous=<workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\does-not-exist\old.xlsx
+2026-12-06T04:35:37.3167701+08:00 NATIVE-DIALOG stage=cancel-missing-old-directory hwnd=10815126 pid=27248 owner=7014362 title=另存结果（不会改动原文件）
+2026-12-06T04:35:38.3580162+08:00 CAPTURE <workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\cancel-missing-old-directory.png
+2026-12-06T04:35:38.3590111+08:00 ACTION Cancel ownPID=27248 automationId=2
+2026-12-06T04:35:38.5652032+08:00 PASS cancel-missing-old-directory: cancellation returned null without exception
+2026-12-06T04:35:38.5652032+08:00 RETURN cancel-missing-old-directory result=<null>
+2026-12-06T04:35:38.5662030+08:00 PASS native SaveFileDialog selection did not leave output data
+2026-12-06T04:35:38.5842593+08:00 STAGE explorer-exact-folder
+2026-12-06T04:35:38.5962814+08:00 EXPLORER-START exe=C:\WINDOWS\explorer.exe args="<workspace>\artifacts\native-file-actions-20261206-0418\source-run-01\原生 中文 空格 验证 27248" UseShellExecute=False callerApartment=STA
+2026-12-06T04:35:38.5975551+08:00 PASS explorer opens containing directory even with absent result
+2026-12-06T04:35:38.6899226+08:00 EXPLORER process request accepted pid=26576
+2026-12-06T04:35:38.7860301+08:00 FAIL System.UnauthorizedAccessException: 拒绝访问。
+
+2026-12-06T04:35:39.2960550+08:00 END exit=1 assertions=5
+
+SCOPE: Frozen source closure probe, not delivered EXE binary-level verification.
+RESULT: Native save choose/cancel PASS; Explorer request accepted, visible directory NOT VERIFIED. The verifier Shell COM stage denied access, overall exit=1. The earlier PASS line only checked containing-directory resolution, not visible Explorer success. No CLR/ACL/COM settings changed.

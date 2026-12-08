@@ -1,0 +1,19 @@
+# Delivery copy: UTF-8; private paths redacted; original raw log retained outside shipment.
+# ExcelWorkbench 2.4.1 repair verification host
+SampledAt=2026-12-07T01:02:13.9250360+08:00
+OS=Microsoft Windows 10 Pro 10.0.19045 x64
+TotalVisibleMemoryKiB=8253672
+CPU=Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz
+PhysicalCores=2
+LogicalProcessors=4
+MaxClockSpeedMHz=2712
+DotNetFrameworkVersion=4.8.09037
+DotNetFrameworkRelease=533325
+WindowsPowerShell=5.1.19041.6456
+Disk1=TOSHIBA MQ01ABD100; Fixed hard disk media; 1000202273280 bytes
+Disk2=LITEON CV3-8D128; Fixed hard disk media; 128034708480 bytes
+Method=Get-CimInstance Win32_OperatingSystem/Win32_Processor/Win32_DiskDrive; HKLM Software Microsoft NET Framework Setup NDP v4 Full
+HostProbe=PASS; read-only; no runtime installation or system setting changes
+TargetWindowsServer2008SP2=NOT_TESTED
+TargetActualDotNet46=NOT_TESTED
+TargetNativeDPI=NOT_TESTED

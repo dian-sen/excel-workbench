@@ -1,0 +1,5 @@
+Compiler: Framework C# compiler (language restricted to C# 5)
+Reference profile: .NET Framework 4.6; 16 pinned references; /noconfig /nostdlib+
+C# sources: 17; architectures: x86, x64
+OutputRoot: artifacts/v2-build2
+Exit code: 0

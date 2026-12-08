@@ -1,0 +1,9 @@
+ExcelWorkbench 2.4 read-only delivery documentation audit
+Recorded 2026-12-06T17:34:37+08:00; reviewer=release-audit
+Scope: README.md, docs/ui-usage.md, docs/install-and-target-verification.md, docs/新手帮助.md, 帮助.txt, docs/v2-4-test-report.md at the pre-package stage.
+59 Markdown relative links / 24 distinct destinations: source existence PASS; current binary and source package mapping inclusion PASS.
+帮助.txt additional four docs paths: existence and mapping PASS; UTF8 BOM EF BB BF, strict decoding, no U+FFFD PASS.
+Portable directory and file-versus-program move guidance: consistent PASS.
+No old 2.3 result substituted for current result; target OS/runtime/DPI boundaries explicit PASS.
+Performance and package PENDING were correct when reviewed; this is not ZIP, target-OS, native UI or performance certification.
+Read-only review, no source/document changes or test execution by reviewer. No blocking findings.

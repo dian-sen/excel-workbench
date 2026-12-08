@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://api.nuget.org/v3-flatcontainer/sharpziplib/1.3.3/sharpziplib.1.3.3.nupkg",
+  "finalUrl": "https://api.nuget.org/v3-flatcontainer/sharpziplib/1.3.3/sharpziplib.1.3.3.nupkg",
+  "bytes": 655974,
+  "sha256": "1d61104ca87d2adc20ff3225d3bf5d0221fea1bd92856140a8b806e9780832be",
+  "sha512Base64": "X2mW44oxhhRJpJO5OH6RCXq+BvPKk25hjmuRQJFpm3MZvafjkqUyqWwGKH6bPCh4YYPF+8ISrCu90QgJFR5tuw==",
+  "cdnSha512Base64": "X2mW44oxhhRJpJO5OH6RCXq+BvPKk25hjmuRQJFpm3MZvafjkqUyqWwGKH6bPCh4YYPF+8ISrCu90QgJFR5tuw==",
+  "cdnSha512Matches": true,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T18:13:28Z"
+}

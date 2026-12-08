@@ -1,0 +1,12 @@
+ExcelWorkbench automated tests | 2026-12-06T06:51:30 | CLR 4.0.30319.42000 | x64 | Microsoft Windows NT 10.0.19045.0
+DATA SCALE workload=100000x20; bidirectional fill, five date spellings, self duplicate grouping 80000/20000; OS cache not flushed
+DATA SCALE generationSeconds=6.955
+DATA SCALE stage=fill-two-columns seconds=205.648 sampledPrivateMiB=25.1 sampledWorkingMiB=30.0 sampleMs=100 (generation/independent readback excluded)
+DATA SCALE READBACK PASS seconds=32.560 rows=100001 cells=2000020
+DATA SCALE stage=convert-date-column seconds=196.696 sampledPrivateMiB=25.2 sampledWorkingMiB=30.6 sampleMs=100 (generation/independent readback excluded)
+DATA SCALE READBACK PASS seconds=22.489 rows=100001 cells=2000020
+DATA SCALE stage=self-duplicate-whole-row-sort seconds=60.586 sampledPrivateMiB=45.4 sampledWorkingMiB=48.2 sampleMs=100 (generation/independent readback excluded)
+DATA SCALE READBACK PASS seconds=23.682 rows=100001 cells=2100021
+SimpleDataScaleTests PASS assertions=25800275; three complete independent readbacks, native numeric dates, exact backup hashes and whole-row order; not Server 2008 certification
+SimpleDataScaleTests PASS 550.419s
+ALL REQUESTED TEST SUITES PASSED

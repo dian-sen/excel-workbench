@@ -1,0 +1,22 @@
+{
+    "FileName":  "NDP46-KB3045557-x86-x64-AllOS-ENU.exe",
+    "Bytes":  65444688,
+    "SHA256":  "b21d33135e67e3486b154b11f7961d8e1cfd7a603267fb60febb4a6feab5cf87",
+    "FileDescription":  "Microsoft .NET Framework 4.6 Setup",
+    "ProductName":  "Microsoft .NET Framework 4.6",
+    "FileVersion":  "4.6.00081.00",
+    "ProductVersion":  "4.6.00081.00",
+    "OriginalFilename":  "NDP46-KB3045557-x86-x64-AllOS-ENU.exe",
+    "CompanyName":  "Microsoft Corporation",
+    "SignatureStatus":  "Valid",
+    "SignatureStatusMessage":  "Signature verified.",
+    "SignerSubject":  "CN=Microsoft Corporation, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+    "SignerIssuer":  "CN=Microsoft Code Signing PCA, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+    "SignerThumbprint":  "3BDA323E552DB1FDE5F4FBEE75D6D5B2B187EEDC",
+    "SignerNotBefore":  "2015-06-04T17:42:45.0000000Z",
+    "SignerNotAfter":  "2016-09-04T17:42:45.0000000Z",
+    "TimestampSubject":  "CN=Microsoft Time-Stamp Service, OU=nCipher DSE ESN:C0F4-3086-DEF8, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+    "TimestampThumbprint":  "5740FB2B2D092E26E2E9DFFAE9E53412B9F7D21B",
+    "VerifiedUtc":  "2026-12-05T06:05:47.5082624Z",
+    "Executed":  false
+}

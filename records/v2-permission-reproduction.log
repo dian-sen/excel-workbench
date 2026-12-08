@@ -1,0 +1,9 @@
+BUILD=v2-build2/x64
+EXIT=1
+REPORT=<workspace>\records\permission-v2-build2-x64.json
+BUILD=v2-permission-fix/x86
+EXIT=0
+REPORT=<workspace>\records\permission-v2-permission-fix-x86.json
+BUILD=v2-permission-fix/x64
+EXIT=0
+REPORT=<workspace>\records\permission-v2-permission-fix-x64.json

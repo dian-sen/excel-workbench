@@ -1,0 +1,197 @@
+# Delivery copy: UTF-8; private paths redacted; original raw log retained outside shipment.
+ExcelWorkbench automated tests | 2026-12-07T03:18:31 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+NormalizationTests PASS 0.110s
+EngineTests PASS 13.503s
+IOTests PASS: 77 assertions (real OOXML/OLE/BIFF files)
+IOTests PASS 9.186s
+IntegrationTests: PASS (real XLSX fixtures, small acceptance scenarios)
+IntegrationTests PASS 0.711s
+SimpleWorkflowTests lookup-original-columns-selected-reference-no-cartesian PASS
+SimpleWorkflowTests same-workbook-and-same-sheet PASS
+SimpleWorkflowTests exact-identifiers-and-numeric-risk PASS
+SimpleWorkflowTests decimal-canonical-and-exact-text-precision PASS
+SimpleWorkflowTests risky-reference-is-conservative PASS
+SimpleWorkflowTests cleanup-opt-in-no-interior-overclean PASS
+SimpleWorkflowTests append-order-headers-duplicates-internal-blanks PASS
+SimpleWorkflowTests schema-mismatch-is-atomic PASS
+SimpleWorkflowTests input-output-path-protection PASS
+SimpleWorkflowTests cancellation-preserves-existing-output PASS
+SimpleWorkflowTests physical-rows-and-late-extra-column PASS
+SimpleWorkflowTests typed-cells-dates-precision-text-injection PASS
+SimpleWorkflowTests date-format-and-iso-fail-closed PASS
+SimpleWorkflowTests formula-cache-only-and-missing-cache-aborts PASS
+SimpleWorkflowTests preview-bound-and-256-input-columns PASS
+SimpleWorkflowTests PASS assertions=11244 (independent OOXML fixtures and complete result reload)
+SimpleWorkflowTests PASS 2.293s
+HeaderEditingTests required-public-edit-contract PASS
+HeaderEditingTests comparison-only-unicode-normalization-and-ui-parity PASS
+HeaderEditingTests invisible-header-merge-cleans-output-keeps-raw-source-and-data PASS
+HeaderEditingTests visible-mismatch-position-and-count-remain-atomic PASS
+HeaderEditingTests rename-selected-row-backup-and-all-other-parts PASS
+HeaderEditingTests insert-row-shifts-sparse-physical-rows-not-data-values PASS
+HeaderEditingTests delete-only-trailing-headerless-columns PASS
+HeaderEditingTests sheet-view-coordinates-follow-insertion-and-tail-deletion PASS
+HeaderEditingTests frozen-counts-and-split-twips-follow-safe-display-mapping PASS
+HeaderEditingTests confirmed-plan-display-fields-cannot-enlarge-deletion PASS
+HeaderEditingTests confirmed-plan-detects-same-length-same-mtime-body-change PASS
+HeaderEditingTests stale-raw-header-even-if-normalized-equal-is-rejected PASS
+HeaderEditingTests cancel-lock-readonly-and-invalid-headers-are-safe PASS
+HeaderEditingTests newline-and-excel-escape-original-text-survives-all-write-paths PASS
+HeaderEditingTests unknown-relations-and-opaque-binaries-explicitly-fail-closed PASS
+HeaderEditingTests complex-reference-shifts-explicitly-fail-closed PASS
+HeaderEditingTests PASS assertions=1331 (real ZIP/XML fixtures, exact backups and independent package/cell readback)
+HeaderEditingTests PASS 4.985s
+SimpleFileActionsTests PASS assertions=81 (injected dialogs and pure ProcessStartInfo/path checks; no native dialogs or external processes)
+SimpleFileActionsTests PASS 0.128s
+SimpleXlsHeaderTests PASS: 91 assertions (real BIFF8 source writeback, exact backups and XLSX export)
+SimpleXlsHeaderTests PASS 12.349s
+SimplePathSafetyTests distinct-identical-content-files PASS
+SimplePathSafetyTests hard-link identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests late-output-alias-at-commit PASS
+SimplePathSafetyTests junction identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests PASS assertions=261 skippedNativeGroups=0
+SimplePathSafetyTests PASS 0.309s
+TemporaryStorageTests PASS assertions=367 (sharedStrings, invalid process TEMP/TMP, fallback, complete exports and messages)
+TemporaryStorageTests PASS 0.368s
+SimpleDateConversionTests: 1225 checks passed.
+SimpleDateConversionTests PASS 0.040s
+SimpleDataEditingTests blank-is-not-zero-null-or-joiner PASS
+SimpleDataEditingTests xlsx-fill-exact-types-display-and-opaque-preservation PASS
+SimpleDataEditingTests strict-and-explicit-partial-never-copy-risk-formula-error PASS
+SimpleDataEditingTests dates-five-spellings-native1900-and-followup-export PASS
+SimpleDataEditingTests dates-five-spellings-native1904-and-followup-export PASS
+SimpleDataEditingTests misstyled-date-code-warns-real2234-and-ambiguity-block PASS
+SimpleDataEditingTests confirmed-plan-is-private-snapshot-not-display-fields PASS
+SimpleDataEditingTests sha-identity-lock-readonly-and-cancellation-fail-safe PASS
+SimpleDataEditingTests bounded-preview-physical-maxrows-and-merged-data PASS
+SimpleDataEditingTests biff8-fill-date-strict-partial-and-backups PASS
+SimpleDataEditingTests PASS assertions=295; independent OOXML/NPOI readback, original backups, no shell/Excel automation
+SimpleDataEditingTests PASS 1.265s
+SimpleSelfSortTests default-off-and-far-physical-pairs-move-whole-typed-rows PASS
+SimpleSelfSortTests same-column-excludes-self-by-physical-row-not-relative-index PASS
+SimpleSelfSortTests cross-sheet-and-cross-column-status-is-a-membership-not-b-group PASS
+SimpleSelfSortTests cleanup-risk-blank-long-text-and-leading-zero-stability PASS
+SimpleSelfSortTests native-hardlink-alias-and-different-file-rejection PASS
+SimpleSelfSortTests cancel-preserves-prior-result-and-source PASS
+SimpleSelfSortTests real-biff8-source-grouping PASS
+SimpleSelfSortTests PASS assertions=194170; full independent result reload, physical-row self exclusion, source SHA checks
+SimpleSelfSortTests PASS 8.830s
+PortableWorkspaceTests PASS assertions=334 (real isolated directory/file conflicts; injected access exceptions; no ACL/native-shell changes)
+PortableWorkspaceTests PASS 0.159s
+HeaderCompatibilityUnitTests PASS checks=17
+HeaderCompatibilityUnitTests PASS 0.009s
+HeaderCompatibilityAcceptanceTests frozen-insertion-counts-before-at-after-boundary PASS
+HeaderCompatibilityAcceptanceTests frozen-tail-deletion-distinguishes-pane-from-selection PASS
+HeaderCompatibilityAcceptanceTests split-pane-twips-do-not-become-row-or-column-counts PASS
+HeaderCompatibilityAcceptanceTests zero-frozen-pane-removed-with-valid-selection PASS
+HeaderCompatibilityAcceptanceTests known-metadata-attributes-survive-all-write-paths FAIL: HeaderCompatibilityAcceptanceTests: empty extension list is retained without inventing an unsupported extension
+HeaderCompatibilityAcceptanceTests unselected-sheet-extension-is-opaque-and-byte-preserved FAIL: 尾列删除无法安全处理工作表扩展URI「urn:other-sheet-private」；请先在Excel中移除对应功能或另存为普通工作簿。
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute ref
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute sqref
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute topLeftCell
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute activeCell
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute xSplit
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute ySplit
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute min
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute max
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute colId
+HeaderCompatibilityAcceptanceTests refusal variant: extension coordinate attribute formula
+HeaderCompatibilityAcceptanceTests refusal variant: unknown extension URI is not excused by a known child namespace
+HeaderCompatibilityAcceptanceTests extension-coordinate-attributes-and-unknown-uri-fail-closed FAIL: HeaderCompatibilityAcceptanceTests: unknown extension URI is not excused by a known child namespace preview identifies unsupported node/URI: 节点「ext」; actual=尾列删除无法安全处理工作表扩展URI「urn:not-whitelisted」；请先在Excel中移除对应功能或另存为普通工作簿。
+HeaderCompatibilityAcceptanceTests refusal variant: conditional
+HeaderCompatibilityAcceptanceTests refusal variant: validation
+HeaderCompatibilityAcceptanceTests refusal variant: unknown-range
+HeaderCompatibilityAcceptanceTests refusal variant: target-formula
+HeaderCompatibilityAcceptanceTests refusal variant: other-formula
+HeaderCompatibilityAcceptanceTests refusal variant: other-formula-with-extension
+HeaderCompatibilityAcceptanceTests refusal variant: other-range-extension
+HeaderCompatibilityAcceptanceTests refusal variant: defined-name
+HeaderCompatibilityAcceptanceTests refusal variant: drawing
+HeaderCompatibilityAcceptanceTests refusal variant: unknown-relation
+HeaderCompatibilityAcceptanceTests refusal variant: spoofed-safe-relation
+HeaderCompatibilityAcceptanceTests refusal variant: external-relation
+HeaderCompatibilityAcceptanceTests refusal variant: opaque-binary
+HeaderCompatibilityAcceptanceTests formula-ranges-and-complex-relations-still-fail-closed PASS
+HeaderCompatibilityAcceptanceTests refusal variant: invalid pane frozen 1.5/2
+HeaderCompatibilityAcceptanceTests refusal variant: invalid pane frozen -1/2
+HeaderCompatibilityAcceptanceTests refusal variant: invalid pane frozen 16385/2
+HeaderCompatibilityAcceptanceTests refusal variant: invalid pane frozenSplit 1/1048577
+HeaderCompatibilityAcceptanceTests refusal variant: invalid pane split NaN/2
+HeaderCompatibilityAcceptanceTests refusal variant: invalid pane split 1/Infinity
+HeaderCompatibilityAcceptanceTests refusal variant: invalid pane unknown 1/2
+HeaderCompatibilityAcceptanceTests invalid-pane-boundaries-reject-without-writing PASS
+ExcelWorkbench.Tests.exe : System.InvalidOperationException: HeaderCompatibilityAcceptanceTests failures (3):
+At <PROJECT>\artifacts\v241-verification.ps1:
+21 char:9
++         & $Executable @Arguments 2>&1 | Tee-Object -FilePath $log
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (System.InvalidO...s failures (3)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+known-metadata-attributes-survive-all-write-paths: System.InvalidOperationException: HeaderCompatibilityAcceptanceTests
+: empty extension list is retained without inventing an unsupported extension
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Check(Boolean value, String why) 位置 c:\Users\Administrator\Docum
+ents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 54
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Metadata(String root) 位置 c:\Users\Administrator\Documents\deepse
+ek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 115
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.<>c__DisplayClass12.<Run>b__4() 位置 c:\Users\Administrator\Docume
+nts\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 41
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Case(String name, Action action, List`1 failures) 位置 c:\Users\Ad
+ministrator\Documents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号
+ 52
+
+unselected-sheet-extension-is-opaque-and-byte-preserved: System.NotSupportedException: 尾列删除无法安全处理工作表扩展URI「urn:other-she
+et-private」；请先在Excel中移除对应功能或另存为普通工作簿。
+   在 ExcelWorkbench.WorkbookIO.TailMapValidationExtensions(XmlElement element, Int32 keep) 位置 c:\Users\Administrator\Do
+cuments\deepseek-harness\default-workspace\excel-workbench\src\SimpleHeaderTailCompatibility.cs:行号 585
+   在 ExcelWorkbench.WorkbookIO.TailMapSheetChild(XmlElement element, OoxmlHeaderSession session, SimpleSheet selected, 
+SimpleHeaderEditPlan plan, Boolean target, CancellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-harnes
+s\default-workspace\excel-workbench\src\SimpleHeaderTailCompatibility.cs:行号 464
+   在 ExcelWorkbench.WorkbookIO.TailScanSheet(OoxmlHeaderSession session, TailSheetBinding binding, SimpleSheet selected
+, TailHeaderEditPlan plan, CancellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-worksp
+ace\excel-workbench\src\SimpleHeaderTailCompatibility.cs:行号 258
+   在 ExcelWorkbench.WorkbookIO.AssertTailHeaderSafety(OoxmlHeaderSession session, SimpleSheet selected, TailHeaderEditP
+lan plan, CancellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workben
+ch\src\SimpleHeaderTailCompatibility.cs:行号 232
+   在 ExcelWorkbench.WorkbookIO.AssertOoxmlHeaderSafety(OoxmlHeaderSession session, SimpleSheet selected, SimpleHeaderEd
+itPlan plan, Boolean insert, Boolean structural, CancellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-
+harness\default-workspace\excel-workbench\src\SimpleHeaderEditing.cs:行号 298
+   在 ExcelWorkbench.WorkbookIO.MakeOoxmlHeaderPlan(OoxmlHeaderSession session, SimpleSheet selected, IList`1 requested,
+ Boolean insert, Boolean delete, CancellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-
+workspace\excel-workbench\src\SimpleHeaderEditing.cs:行号 195
+   在 ExcelWorkbench.WorkbookIO.PreviewSimpleOoxmlHeaderEdit(SimpleSheet selected, IList`1 headers, Boolean insert, Bool
+ean delete, CancellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workb
+ench\src\SimpleHeaderEditing.cs:行号 35
+   在 ExcelWorkbench.WorkbookIO.PreviewSimpleHeaderEdit(SimpleSheet selected, IList`1 headers, Boolean insertHeader, Boo
+lean deleteTrailingBlankColumns, CancellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-
+workspace\excel-workbench\src\SimpleWorkbookIO.cs:行号 57
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Apply(String path, String operation) 位置 c:\Users\Administrator\D
+ocuments\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 203
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.OtherSheetMetadata(String root) 位置 c:\Users\Administrator\Docume
+nts\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 127
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.<>c__DisplayClass12.<Run>b__5() 位置 c:\Users\Administrator\Docume
+nts\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 42
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Case(String name, Action action, List`1 failures) 位置 c:\Users\Ad
+ministrator\Documents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号
+ 52
+
+extension-coordinate-attributes-and-unknown-uri-fail-closed: System.InvalidOperationException: HeaderCompatibilityAccep
+tanceTests: unknown extension URI is not excused by a known child namespace preview identifies unsupported node/URI: 节点
+「ext」; actual=尾列删除无法安全处理工作表扩展URI「urn:not-whitelisted」；请先在Excel中移除对应功能或另存为普通工作簿。
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Check(Boolean value, String why) 位置 c:\Users\Administrator\Docum
+ents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 54
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.RejectUnchanged(String path, Action action, String why, String[]
+ messageFragments) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderC
+ompatibilityAcceptanceTests.cs:行号 266
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.RejectBoth(String path, String why, String[] messageFragments) 位
+置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptan
+ceTests.cs:行号 255
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.UnsafeMetadata(String root) 位置 c:\Users\Administrator\Documents\
+deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 137
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.<>c__DisplayClass12.<Run>b__6() 位置 c:\Users\Administrator\Docume
+nts\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 43
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Case(String name, Action action, List`1 failures) 位置 c:\Users\Ad
+ministrator\Documents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号
+ 52
+   在 ExcelWorkbench.HeaderCompatibilityAcceptanceTests.Run() 位置 c:\Users\Administrator\Documents\deepseek-harness\defau
+lt-workspace\excel-workbench\tests\HeaderCompatibilityAcceptanceTests.cs:行号 46

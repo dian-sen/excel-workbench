@@ -1,0 +1,211 @@
+ACTUAL FROZEN 2.3 NATIVE VALIDATION | 2026-12-06 | Windows 10 / CLR 4.0.30319.42000
+Scope: newly started, owned x86/x64 production EXEs only; no source or binary edits, no user workbooks, ACL/trust/global environment/runtime changes.
+Final evidence judgment:
+- Startup PASS: both native visible main windows, exact 2.3 title, 74 child controls, screenshot reviewed by probe owner and root.
+- Cancel PASS for observable UI behavior: owned dialog closed, initially empty path and status unchanged, no visible error. Not an internal LastError assertion.
+- Select PARTIAL: filename input full-path readback matched the synthetic Chinese/spaces target (194 UTF-16 units); Save id=1 invoked and dialog closed; fresh native status and screenshots show a populated output field and successful-selection status. Complete output-field string roundtrip UNVERIFIED.
+- Automated NOT-PASS/UIA empty return values below were inconsistent with the later native status and screenshot. Cache/proxy/timing mechanism was not isolated. Do not equate verifier NOT-PASS with product selection failure or upgrade PARTIAL to full PASS.
+- Explorer visibility UNVERIFIED; not triggered without completed export. Prior Shell COM refusal was not retried or bypassed.
+- First private native probe had an overly strict hidden-ErrorDetails accessibility assertion. Only that private verifier was corrected; original private artifacts retained. No additional product rebuild.
+- Only owned new processes were closed using WM_CLOSE, exit 0. No selected result file contents were created by choosing the name.
+- Screenshots and native file-dialog folder listings stay private and are excluded from release archives.
+
+--- EVIDENCE-VERDICT.json (workspace path sanitized) ---
+{
+  "scope": "Actual frozen ExcelWorkbench 2.3.0.0 x86/x64 EXEs; existing captured evidence only; no replay after parent direction",
+  "targets": [
+    {
+      "line": 47,
+      "fullPath": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\excel-workbench\\artifacts\\native-startup-v23\\run-20261206-0648-hidden-detail-fix\\observations\\x86 自建 中文 空格 目录\\实际 2.3 选择结果.xlsx",
+      "length": 194
+    },
+    {
+      "line": 100,
+      "fullPath": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace\\excel-workbench\\artifacts\\native-startup-v23\\run-20261206-0648-hidden-detail-fix\\observations\\x64 自建 中文 空格 目录\\实际 2.3 选择结果.xlsx",
+      "length": 194
+    }
+  ],
+  "environment": {
+    "os": "Windows 10.0.19045",
+    "clr": "4.0.30319.42000",
+    "probePid": 18796,
+    "apartment": "STA"
+  },
+  "architectures": [
+    {
+      "name": "x86",
+      "pid": 9156,
+      "mainHwnd": 3080712,
+      "mainVisibleAtMs": 7013,
+      "mainCapturedAtMs": 10590,
+      "saveSelectHwnd": 9766760,
+      "saveSelectButton": {
+        "automationId": "1",
+        "name": "保存(S)"
+      },
+      "fileNameEditAutomationId": "1001",
+      "dialogLocationSeen": "此电脑 > 文档 (地址: 文档)",
+      "uiaReturnedOutputPath": "",
+      "uiaReturnedStatus": "先选文件和比较列，再选择结果保存位置。",
+      "nativeReturnedStatus": "保存位置已选好，确认后点击“开始查重并导出”。",
+      "postActionExactOwnedDialogAbsent": true,
+      "exitCode": 0
+    },
+    {
+      "name": "x64",
+      "pid": 7400,
+      "mainHwnd": 4720828,
+      "mainVisibleAtMs": 7017,
+      "mainCapturedAtMs": 8318,
+      "saveSelectHwnd": 6621564,
+      "saveSelectButton": {
+        "automationId": "1",
+        "name": "保存(S)"
+      },
+      "fileNameEditAutomationId": "1001",
+      "dialogLocationSeen": "此电脑 > 文档 (地址: 文档)",
+      "uiaReturnedOutputPath": "",
+      "uiaReturnedStatus": "先选文件和比较列，再选择结果保存位置。",
+      "nativeReturnedStatus": "保存位置已选好，确认后点击“开始查重并导出”。",
+      "postActionExactOwnedDialogAbsent": true,
+      "exitCode": 0
+    }
+  ],
+  "verdict": {
+    "actual2_3Startup": "PASS both architectures; image reviewed",
+    "nativeCancel": "PASS observable unchanged empty output field/status, no visible error, owned dialog closed; not internal LastError assertion",
+    "nativeSelect": "PARTIAL: input full target readback, correctly identified Save invoked, dialog closed and main visually filled + native status success; exact output field string roundtrip UNVERIFIED",
+    "automatedNotPass": "Original UIA output/status readings inconsistent with later native status and screenshot; cached/proxy/timing mechanism not isolated; do not report product selection failure or exact roundtrip pass",
+    "explorer": "UNVERIFIED; not triggered without completed export; prior Shell COM refusal not retried"
+  },
+  "unchangedProductHashes": {
+    "x86": "794D7614991D8B33DE1AB8B548561E624B3B44AAA2A8A62FD423DEF6B67162D5",
+    "x64": "E92DC6087F1D90023CE56913D8299C40DA0FBF2B99C9A632B3935BAF304C2AE5"
+  }
+}
+
+--- observations/startup.log (workspace path sanitized) ---
+2026-12-06T06:49:24.4314610+08:00 SCOPE actual 2.3 delivery EXEs only; no Assembly.LoadFrom; own newly-created PID windows/dialogs only; only save-position/cancel on synthetic paths; no existing-window interaction; no system/trust/ACL/TEMP/environment changes
+2026-12-06T06:49:24.4545993+08:00 ENV probePID=18796 apartment=STA OS=Microsoft Windows NT 10.0.19045.0 CLR=4.0.30319.42000
+2026-12-06T06:49:24.6052022+08:00 BINARY arch=x86 path=<workspace>\excel-workbench\artifacts\v2-data-final\x86\ExcelWorkbench.exe SHA256=794D7614991D8B33DE1AB8B548561E624B3B44AAA2A8A62FD423DEF6B67162D5 FileVersion=2.3.0.0 ProductVersion=2.3.0.0 PE=machine=0x014C,optionalMagic=0x010B
+2026-12-06T06:49:24.6052022+08:00 CALL Process.Start FileName=<workspace>\excel-workbench\artifacts\v2-data-final\x86\ExcelWorkbench.exe Arguments=<empty> UseShellExecute=False WorkingDirectory=<workspace>\excel-workbench\artifacts\v2-data-final\x86 WindowStyle=Normal CreateNoWindow=False
+2026-12-06T06:49:24.7566045+08:00 STARTED arch=x86 pid=9156 startTime=2026-12-06T06:49:24.6298476+08:00
+2026-12-06T06:49:24.7611097+08:00 PROCESS-BITNESS pid=9156 IsWow64ProcessSuccess=True wow64=True nativeError=0
+2026-12-06T06:49:28.1408956+08:00 INPUT-IDLE pid=9156 result=True elapsedMs=3525 MainWindowHandle=0 MainWindowTitle= (not a readiness verdict)
+2026-12-06T06:49:28.1598686+08:00 OBSERVE arch=x86 pid=9156 elapsedMs=3547 MainWindowHandle=0 MainWindowTitle= ownTopWindows=4
+2026-12-06T06:49:28.1618428+08:00 WINDOW pid=9156 hwnd=8718078 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:49:28.1618428+08:00 WINDOW pid=9156 hwnd=7012678 visible=False class=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 title=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 rect=0,0,0,0
+2026-12-06T06:49:28.1618428+08:00 WINDOW pid=9156 hwnd=10881194 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:28.1618428+08:00 WINDOW pid=9156 hwnd=15534066 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:28.1681428+08:00 OBSERVE arch=x86 pid=9156 elapsedMs=3555 MainWindowHandle=0 MainWindowTitle= ownTopWindows=4
+2026-12-06T06:49:28.1681428+08:00 WINDOW pid=9156 hwnd=8718078 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:49:28.1681428+08:00 WINDOW pid=9156 hwnd=7012678 visible=False class=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 title=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 rect=0,0,0,0
+2026-12-06T06:49:28.1681428+08:00 WINDOW pid=9156 hwnd=10881194 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:28.1681428+08:00 WINDOW pid=9156 hwnd=15534066 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:28.1737677+08:00 OBSERVE arch=x86 pid=9156 elapsedMs=3563 MainWindowHandle=0 MainWindowTitle= ownTopWindows=4
+2026-12-06T06:49:28.1737677+08:00 WINDOW pid=9156 hwnd=8718078 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:49:28.1737677+08:00 WINDOW pid=9156 hwnd=7012678 visible=False class=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 title=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 rect=0,0,0,0
+2026-12-06T06:49:28.1737677+08:00 WINDOW pid=9156 hwnd=10881194 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:28.1737677+08:00 WINDOW pid=9156 hwnd=15534066 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:31.6195273+08:00 OBSERVE arch=x86 pid=9156 elapsedMs=7013 MainWindowHandle=3080712 MainWindowTitle=Excel 查重与合并 · 2.3 ownTopWindows=10
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=3475290 visible=False class=WindowsForms10.tooltips_class32.app.0.34f5582_r8_ad1 title= rect=0,0,136,39
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=3080712 visible=True class=WindowsForms10.Window.8.app.0.34f5582_r8_ad1 title=Excel 查重与合并 · 2.3 rect=93,14,1180,700
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=8718078 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=7012678 visible=False class=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 title=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 rect=0,0,0,0
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=3146654 visible=False class=ComboLBox title= rect=0,25,446,1
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=18613302 visible=False class=ComboLBox title= rect=0,25,341,1
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=16517606 visible=False class=ComboLBox title= rect=0,25,445,1
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=10356952 visible=False class=ComboLBox title= rect=0,25,340,1
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=10881194 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:31.6195273+08:00 WINDOW pid=9156 hwnd=15534066 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:49:31.6257196+08:00 CONTROLS pid=9156 parent=3080712 file=x86-main-controls.txt count=74 visibleText=Excel 查重与合并   ·   结果另存；整理源文件需确认并保留完整备份 | 查重并标记 | 待查表的每一行 → 在对照列找相同内容 → 出现过标记重复 | 1  要检查的表（导出这张表） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 2  对照名单（只用来比较） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 忽略首尾空格 | 忽略英文字母大小写 | 更多比较选项 ▾ | 同文件：重复组优先并整行排序 | 仅同一物理文件可用。同表同列会排除自身命中；不同表或列仍按对照列标记。排序按待查列自身重复组，整行一起移动，其他行保持原序。 | 3  结果保存到 | 选择保存位置… | 输出保留数据及数字/日期格式，公式转为已有结果；不复制颜色图片和原排版。默认保持原列和行顺序，查重加一列标记；仅勾选“同文件排序”时整行重排。 | 开始查重并导出 | 取消 | 先选文件和比较列，再选择结果保存位置。
+2026-12-06T06:49:35.1967964+08:00 SCREENSHOT pid=9156 hwnd=3080712 PrintWindow=True file=x86-main-window.png
+2026-12-06T06:49:35.1967964+08:00 PASS arch=x86 pid=9156 hwnd=3080712 elapsedMs=10590 Exact 2.3 visible native main window; saveControl=True; runControl=True; PrintWindow=True; screenshot requires human visual review
+2026-12-06T06:49:47.7965767+08:00 OPTIONAL-UIA identities pid=9156 choose=ChooseOutput output=OutputPath beforePath= beforeStatus=先选文件和比较列，再选择结果保存位置。
+2026-12-06T06:50:17.3574148+08:00 ACTUAL-DIALOG stage=x86-save-cancel pid=9156 hwnd=1901552 owner=3080712 title=另存结果（不会改动原文件）
+2026-12-06T06:50:17.7551477+08:00 CONTROLS pid=9156 parent=1901552 file=x86-save-cancel-native-controls.txt count=50 visibleText=命名空间树状控制项 | 树视图 | ShellView | 保存(&S) | 取消 | 导航按钮 | 向上一级区段工具栏 | 地址: 文档 | 地址区段工具栏
+2026-12-06T06:50:17.8185259+08:00 SCREENSHOT pid=9156 hwnd=1901552 PrintWindow=True file=x86-save-cancel.png
+2026-12-06T06:50:22.2721595+08:00 ACTUAL-DIALOG-ACTION stage=x86-save-cancel pid=9156 id=2 label=取消
+2026-12-06T06:50:30.2715183+08:00 ACTUAL-DIALOG-RETURN stage=x86-save-cancel path= status=先选文件和比较列，再选择结果保存位置。 errorDetailsExposed=False errorVisible=False error=<hidden/not exposed; not an internal LastError assertion>
+2026-12-06T06:50:30.2728354+08:00 CONTROLS pid=9156 parent=3080712 file=x86-save-cancel-returned-main-controls.txt count=74 visibleText=Excel 查重与合并   ·   结果另存；整理源文件需确认并保留完整备份 | 查重并标记 | 待查表的每一行 → 在对照列找相同内容 → 出现过标记重复 | 1  要检查的表（导出这张表） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 2  对照名单（只用来比较） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 忽略首尾空格 | 忽略英文字母大小写 | 更多比较选项 ▾ | 同文件：重复组优先并整行排序 | 仅同一物理文件可用。同表同列会排除自身命中；不同表或列仍按对照列标记。排序按待查列自身重复组，整行一起移动，其他行保持原序。 | 3  结果保存到 | 选择保存位置… | 输出保留数据及数字/日期格式，公式转为已有结果；不复制颜色图片和原排版。默认保持原列和行顺序，查重加一列标记；仅勾选“同文件排序”时整行重排。 | 开始查重并导出 | 取消 | 先选文件和比较列，再选择结果保存位置。
+2026-12-06T06:50:30.3433284+08:00 SCREENSHOT pid=9156 hwnd=3080712 PrintWindow=True file=x86-save-cancel-returned-main.png
+2026-12-06T06:50:30.3436750+08:00 PASS actual-2.3-x86-save-cancel cancelledWithoutStateChange=True selectedFileExists=False
+2026-12-06T06:50:33.1713333+08:00 ACTUAL-DIALOG stage=x86-save-select pid=9156 hwnd=9766760 owner=3080712 title=另存结果（不会改动原文件）
+2026-12-06T06:50:33.9493635+08:00 ACTUAL-DIALOG filename=<workspace>\excel-workbench\artifacts\native-startup-v23\run-20261206-0648-hidden-detail-fix\observations\x86 自建 中文 空格 目录\实际 2.3 选择结果.xlsx
+2026-12-06T06:50:33.9503616+08:00 CONTROLS pid=9156 parent=9766760 file=x86-save-select-native-controls.txt count=50 visibleText=命名空间树状控制项 | 树视图 | ShellView | 保存(&S) | 取消 | 导航按钮 | 向上一级区段工具栏 | 地址: 文档 | 地址区段工具栏
+2026-12-06T06:50:34.0086536+08:00 SCREENSHOT pid=9156 hwnd=9766760 PrintWindow=True file=x86-save-select.png
+2026-12-06T06:50:35.8676919+08:00 ACTUAL-DIALOG-ACTION stage=x86-save-select pid=9156 id=1 label=保存(S)
+2026-12-06T06:50:48.0402234+08:00 ACTUAL-DIALOG-RETURN stage=x86-save-select path= status=先选文件和比较列，再选择结果保存位置。 errorDetailsExposed=False errorVisible=False error=<hidden/not exposed; not an internal LastError assertion>
+2026-12-06T06:50:48.1082630+08:00 CONTROLS pid=9156 parent=3080712 file=x86-save-select-returned-main-controls.txt count=74 visibleText=Excel 查重与合并   ·   结果另存；整理源文件需确认并保留完整备份 | 查重并标记 | 待查表的每一行 → 在对照列找相同内容 → 出现过标记重复 | 1  要检查的表（导出这张表） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 2  对照名单（只用来比较） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 忽略首尾空格 | 忽略英文字母大小写 | 更多比较选项 ▾ | 同文件：重复组优先并整行排序 | 仅同一物理文件可用。同表同列会排除自身命中；不同表或列仍按对照列标记。排序按待查列自身重复组，整行一起移动，其他行保持原序。 | 3  结果保存到 | 选择保存位置… | 输出保留数据及数字/日期格式，公式转为已有结果；不复制颜色图片和原排版。默认保持原列和行顺序，查重加一列标记；仅勾选“同文件排序”时整行重排。 | 开始查重并导出 | 取消 | 保存位置已选好，确认后点击“开始查重并导出”。
+2026-12-06T06:50:48.2221560+08:00 SCREENSHOT pid=9156 hwnd=3080712 PrintWindow=True file=x86-save-select-returned-main.png
+2026-12-06T06:50:48.2221560+08:00 NOT-PASS actual-2.3-x86-save-select cancelledWithoutStateChange=False selectedFileExists=False
+2026-12-06T06:50:48.2445634+08:00 OPTIONAL-NOT-VERIFIED arch=x86 System.InvalidOperationException: Actual save dialog did not preserve/accept expected state
+   在 StartupProbeV23.OptionalActualDialogs(Process process, Window main, String architecture) HResult=0x80131509
+2026-12-06T06:50:48.2630788+08:00 CLEANUP WM_CLOSE own pid=9156 hwnd=3080712 title=Excel 查重与合并 · 2.3 accepted=True
+2026-12-06T06:50:49.7019425+08:00 CLEANUP own pid=9156 HasExited=True ExitCode=0
+2026-12-06T06:50:49.9325365+08:00 BINARY-UNCHANGED arch=x86 equal=True SHA256=794D7614991D8B33DE1AB8B548561E624B3B44AAA2A8A62FD423DEF6B67162D5
+2026-12-06T06:50:50.1338403+08:00 BINARY arch=x64 path=<workspace>\excel-workbench\artifacts\v2-data-final\x64\ExcelWorkbench.exe SHA256=E92DC6087F1D90023CE56913D8299C40DA0FBF2B99C9A632B3935BAF304C2AE5 FileVersion=2.3.0.0 ProductVersion=2.3.0.0 PE=machine=0x8664,optionalMagic=0x020B
+2026-12-06T06:50:50.1338807+08:00 CALL Process.Start FileName=<workspace>\excel-workbench\artifacts\v2-data-final\x64\ExcelWorkbench.exe Arguments=<empty> UseShellExecute=False WorkingDirectory=<workspace>\excel-workbench\artifacts\v2-data-final\x64 WindowStyle=Normal CreateNoWindow=False
+2026-12-06T06:50:51.3827558+08:00 STARTED arch=x64 pid=7400 startTime=2026-12-06T06:50:50.1358481+08:00
+2026-12-06T06:50:51.3827558+08:00 PROCESS-BITNESS pid=7400 IsWow64ProcessSuccess=True wow64=False nativeError=0
+2026-12-06T06:50:55.0264164+08:00 INPUT-IDLE pid=7400 result=True elapsedMs=4886 MainWindowHandle=0 MainWindowTitle= (not a readiness verdict)
+2026-12-06T06:50:55.0339175+08:00 OBSERVE arch=x64 pid=7400 elapsedMs=4896 MainWindowHandle=0 MainWindowTitle= ownTopWindows=2
+2026-12-06T06:50:55.0339175+08:00 WINDOW pid=7400 hwnd=10355798 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:50:55.0339175+08:00 WINDOW pid=7400 hwnd=4523820 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:50:55.0429438+08:00 OBSERVE arch=x64 pid=7400 elapsedMs=4901 MainWindowHandle=0 MainWindowTitle= ownTopWindows=2
+2026-12-06T06:50:55.0429438+08:00 WINDOW pid=7400 hwnd=10355798 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:50:55.0429438+08:00 WINDOW pid=7400 hwnd=4523820 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:50:55.0481858+08:00 OBSERVE arch=x64 pid=7400 elapsedMs=4910 MainWindowHandle=0 MainWindowTitle= ownTopWindows=4
+2026-12-06T06:50:55.0481858+08:00 WINDOW pid=7400 hwnd=10946730 visible=False class=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 title=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 rect=0,0,0,0
+2026-12-06T06:50:55.0481858+08:00 WINDOW pid=7400 hwnd=10355798 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:50:55.0481858+08:00 WINDOW pid=7400 hwnd=4653664 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:50:55.0481858+08:00 WINDOW pid=7400 hwnd=4523820 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:50:57.1508095+08:00 OBSERVE arch=x64 pid=7400 elapsedMs=7017 MainWindowHandle=4720828 MainWindowTitle=Excel 查重与合并 · 2.3 ownTopWindows=10
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=12124898 visible=False class=WindowsForms10.tooltips_class32.app.0.34f5582_r8_ad1 title= rect=0,0,136,39
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=4720828 visible=True class=WindowsForms10.Window.8.app.0.34f5582_r8_ad1 title=Excel 查重与合并 · 2.3 rect=93,14,1180,700
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=10946730 visible=False class=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 title=.NET-BroadcastEventWindow.4.0.0.0.34f5582.0 rect=0,0,0,0
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=10355798 visible=False class=GDI+ Hook Window Class title=GDI+ Window (ExcelWorkbench.exe) rect=0,0,1,1
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=6556172 visible=False class=ComboLBox title= rect=0,25,446,1
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=3604928 visible=False class=ComboLBox title= rect=0,25,341,1
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=7997818 visible=False class=ComboLBox title= rect=0,25,445,1
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=7931622 visible=False class=ComboLBox title= rect=0,25,340,1
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=4653664 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:50:57.1508095+08:00 WINDOW pid=7400 hwnd=4523820 visible=False class=IME title=Default IME rect=0,0,0,0
+2026-12-06T06:50:57.3628861+08:00 CONTROLS pid=7400 parent=4720828 file=x64-main-controls.txt count=74 visibleText=Excel 查重与合并   ·   结果另存；整理源文件需确认并保留完整备份 | 查重并标记 | 待查表的每一行 → 在对照列找相同内容 → 出现过标记重复 | 1  要检查的表（导出这张表） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 2  对照名单（只用来比较） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 忽略首尾空格 | 忽略英文字母大小写 | 更多比较选项 ▾ | 同文件：重复组优先并整行排序 | 仅同一物理文件可用。同表同列会排除自身命中；不同表或列仍按对照列标记。排序按待查列自身重复组，整行一起移动，其他行保持原序。 | 3  结果保存到 | 选择保存位置… | 输出保留数据及数字/日期格式，公式转为已有结果；不复制颜色图片和原排版。默认保持原列和行顺序，查重加一列标记；仅勾选“同文件排序”时整行重排。 | 开始查重并导出 | 取消 | 先选文件和比较列，再选择结果保存位置。
+2026-12-06T06:50:58.4526388+08:00 SCREENSHOT pid=7400 hwnd=4720828 PrintWindow=True file=x64-main-window.png
+2026-12-06T06:50:58.4526388+08:00 PASS arch=x64 pid=7400 hwnd=4720828 elapsedMs=8318 Exact 2.3 visible native main window; saveControl=True; runControl=True; PrintWindow=True; screenshot requires human visual review
+2026-12-06T06:51:13.4790498+08:00 OPTIONAL-UIA identities pid=7400 choose=ChooseOutput output=OutputPath beforePath= beforeStatus=先选文件和比较列，再选择结果保存位置。
+2026-12-06T06:51:36.0947186+08:00 ACTUAL-DIALOG stage=x64-save-cancel pid=7400 hwnd=3671868 owner=4720828 title=另存结果（不会改动原文件）
+2026-12-06T06:51:36.4531465+08:00 CONTROLS pid=7400 parent=3671868 file=x64-save-cancel-native-controls.txt count=50 visibleText=命名空间树状控制项 | 树视图 | ShellView | 保存(&S) | 取消 | 导航按钮 | 向上一级区段工具栏 | 地址: 文档 | 地址区段工具栏
+2026-12-06T06:51:36.5019911+08:00 SCREENSHOT pid=7400 hwnd=3671868 PrintWindow=True file=x64-save-cancel.png
+2026-12-06T06:51:38.7443098+08:00 ACTUAL-DIALOG-ACTION stage=x64-save-cancel pid=7400 id=2 label=取消
+2026-12-06T06:51:47.7038442+08:00 ACTUAL-DIALOG-RETURN stage=x64-save-cancel path= status=先选文件和比较列，再选择结果保存位置。 errorDetailsExposed=False errorVisible=False error=<hidden/not exposed; not an internal LastError assertion>
+2026-12-06T06:51:47.8380115+08:00 CONTROLS pid=7400 parent=4720828 file=x64-save-cancel-returned-main-controls.txt count=74 visibleText=Excel 查重与合并   ·   结果另存；整理源文件需确认并保留完整备份 | 查重并标记 | 待查表的每一行 → 在对照列找相同内容 → 出现过标记重复 | 1  要检查的表（导出这张表） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 2  对照名单（只用来比较） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 忽略首尾空格 | 忽略英文字母大小写 | 更多比较选项 ▾ | 同文件：重复组优先并整行排序 | 仅同一物理文件可用。同表同列会排除自身命中；不同表或列仍按对照列标记。排序按待查列自身重复组，整行一起移动，其他行保持原序。 | 3  结果保存到 | 选择保存位置… | 输出保留数据及数字/日期格式，公式转为已有结果；不复制颜色图片和原排版。默认保持原列和行顺序，查重加一列标记；仅勾选“同文件排序”时整行重排。 | 开始查重并导出 | 取消 | 先选文件和比较列，再选择结果保存位置。
+2026-12-06T06:51:47.9390332+08:00 SCREENSHOT pid=7400 hwnd=4720828 PrintWindow=True file=x64-save-cancel-returned-main.png
+2026-12-06T06:51:47.9391925+08:00 PASS actual-2.3-x64-save-cancel cancelledWithoutStateChange=True selectedFileExists=False
+2026-12-06T06:51:50.9680144+08:00 ACTUAL-DIALOG stage=x64-save-select pid=7400 hwnd=6621564 owner=4720828 title=另存结果（不会改动原文件）
+2026-12-06T06:51:51.2687837+08:00 ACTUAL-DIALOG filename=<workspace>\excel-workbench\artifacts\native-startup-v23\run-20261206-0648-hidden-detail-fix\observations\x64 自建 中文 空格 目录\实际 2.3 选择结果.xlsx
+2026-12-06T06:51:51.2697818+08:00 CONTROLS pid=7400 parent=6621564 file=x64-save-select-native-controls.txt count=50 visibleText=命名空间树状控制项 | 树视图 | ShellView | 保存(&S) | 取消 | 导航按钮 | 向上一级区段工具栏 | 地址: 文档 | 地址区段工具栏
+2026-12-06T06:51:52.0010417+08:00 SCREENSHOT pid=7400 hwnd=6621564 PrintWindow=True file=x64-save-select.png
+2026-12-06T06:51:52.3185061+08:00 ACTUAL-DIALOG-ACTION stage=x64-save-select pid=7400 id=1 label=保存(S)
+2026-12-06T06:52:00.7537527+08:00 ACTUAL-DIALOG-RETURN stage=x64-save-select path= status=先选文件和比较列，再选择结果保存位置。 errorDetailsExposed=False errorVisible=False error=<hidden/not exposed; not an internal LastError assertion>
+2026-12-06T06:52:01.4595311+08:00 CONTROLS pid=7400 parent=4720828 file=x64-save-select-returned-main-controls.txt count=74 visibleText=Excel 查重与合并   ·   结果另存；整理源文件需确认并保留完整备份 | 查重并标记 | 待查表的每一行 → 在对照列找相同内容 → 出现过标记重复 | 1  要检查的表（导出这张表） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 2  对照名单（只用来比较） | 选择文件… | 工作表 | 表头行 | 1 | 编辑 / 插入表头… | 删除后续无表头列… | 整理列数据… | 补齐两列 / 日期转换 | 比较哪一列 | 这一列的前 5 行内容（空白也保留） | 选择文件后，可预览原始数据的前 5 行。 | 忽略首尾空格 | 忽略英文字母大小写 | 更多比较选项 ▾ | 同文件：重复组优先并整行排序 | 仅同一物理文件可用。同表同列会排除自身命中；不同表或列仍按对照列标记。排序按待查列自身重复组，整行一起移动，其他行保持原序。 | 3  结果保存到 | 选择保存位置… | 输出保留数据及数字/日期格式，公式转为已有结果；不复制颜色图片和原排版。默认保持原列和行顺序，查重加一列标记；仅勾选“同文件排序”时整行重排。 | 开始查重并导出 | 取消 | 保存位置已选好，确认后点击“开始查重并导出”。
+2026-12-06T06:52:03.9267286+08:00 SCREENSHOT pid=7400 hwnd=4720828 PrintWindow=True file=x64-save-select-returned-main.png
+2026-12-06T06:52:03.9267286+08:00 NOT-PASS actual-2.3-x64-save-select cancelledWithoutStateChange=False selectedFileExists=False
+2026-12-06T06:52:03.9271286+08:00 OPTIONAL-NOT-VERIFIED arch=x64 System.InvalidOperationException: Actual save dialog did not preserve/accept expected state
+   在 StartupProbeV23.OptionalActualDialogs(Process process, Window main, String architecture) HResult=0x80131509
+2026-12-06T06:52:03.9707651+08:00 CLEANUP WM_CLOSE own pid=7400 hwnd=4720828 title=Excel 查重与合并 · 2.3 accepted=True
+2026-12-06T06:52:07.0362998+08:00 CLEANUP own pid=7400 HasExited=True ExitCode=0
+2026-12-06T06:52:08.4259154+08:00 BINARY-UNCHANGED arch=x64 equal=True SHA256=E92DC6087F1D90023CE56913D8299C40DA0FBF2B99C9A632B3935BAF304C2AE5
+2026-12-06T06:52:08.4274233+08:00 END overall=PASS exit=0
+
+--- cleanup-and-no-output.txt (workspace path sanitized) ---
+ARCH=x86 DirectoryExists=True ResultExists=False
+ARCH=x64 DirectoryExists=True ResultExists=False
+OWN-PID 8596 absent
+OWN-PID 16436 absent
+OWN-PID 23788 absent
+OWN-PID 9156 absent
+OWN-PID 7400 absent
+OWN-PID 18796 absent
+

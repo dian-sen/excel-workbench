@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://www.microsoft.com/en-us/download/details.aspx?id=48137",
+  "finalUrl": "https://www.microsoft.com/en-us/download/details.aspx?id=48137",
+  "bytes": 140210,
+  "sha256": "696cbb18ea1375007ad995834c033c71015b12e5bbc0fdf760a565b109466fac",
+  "sha512Base64": "MhzFSWDikqymJ8NchzkBRtgDnGZXvgSYDP/SnuOVbqQyYZbkZQ5hM0u4dS38kuiHHg6R1JGns7GUwEoLb7c+KA==",
+  "cdnSha512Base64": null,
+  "cdnSha512Matches": null,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T05:35:30Z"
+}

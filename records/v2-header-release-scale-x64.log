@@ -1,0 +1,12 @@
+ExcelWorkbench automated tests | 2026-12-06T04:57:28 | CLR 4.0.30319.42000 | x64 | Microsoft Windows NT 10.0.19045.0
+HEADER SCALE workload=100000x20+1tail; insert=99999x20; fixed-seed lexical values; OS cache not flushed
+HEADER SCALE generationSeconds=4.460
+HEADER SCALE stage=rename-and-delete seconds=135.240 sampledPrivateMiB=23.6 sampledWorkingMiB=27.2 sampleMs=100 (generation/independent verification excluded)
+HEADER SCALE READBACK PASS seconds=16.357 rows=100001 cells=2000020
+HEADER SCALE stage=append-after-edit seconds=42.366 sampledPrivateMiB=24.4 sampledWorkingMiB=28.5 sampleMs=100 (generation/independent verification excluded)
+HEADER SCALE READBACK PASS seconds=20.110 rows=100001 cells=2000020
+HEADER SCALE stage=insert-header seconds=117.435 sampledPrivateMiB=24.7 sampledWorkingMiB=29.0 sampleMs=100 (generation/independent verification excluded)
+HEADER SCALE READBACK PASS seconds=16.197 rows=100001 cells=2000020
+SimpleHeaderScaleTests PASS assertions=18600195; all rows/cells checked; actual source writes and independent ZIP/XML readback; not Server 2008 certification
+SimpleHeaderScaleTests PASS 359.260s
+ALL REQUESTED TEST SUITES PASSED

@@ -1,0 +1,252 @@
+# Delivery copy: UTF-8; private paths redacted; original raw log retained outside shipment.
+ExcelWorkbench automated tests | 2026-12-07T03:22:20 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+HeaderAlternateContentTests workbook-absPath-exact-namespace-whitelist PASS
+HeaderAlternateContentTests refusal variant: alternate branch 0 delete
+HeaderAlternateContentTests refusal variant: alternate branch 0 insert
+HeaderAlternateContentTests refusal variant: alternate branch 1 delete
+HeaderAlternateContentTests refusal variant: alternate branch 1 insert
+HeaderAlternateContentTests refusal variant: alternate branch 2 delete
+HeaderAlternateContentTests refusal variant: alternate branch 2 insert
+HeaderAlternateContentTests refusal variant: alternate branch 3 delete
+HeaderAlternateContentTests refusal variant: alternate branch 3 insert
+HeaderAlternateContentTests refusal variant: alternate branch 4 delete
+HeaderAlternateContentTests refusal variant: alternate branch 4 insert
+HeaderAlternateContentTests refusal variant: alternate branch 5 delete
+HeaderAlternateContentTests refusal variant: alternate branch 5 insert
+HeaderAlternateContentTests refusal variant: alternate branch 6 delete
+HeaderAlternateContentTests refusal variant: alternate branch 6 insert
+HeaderAlternateContentTests refusal variant: alternate branch 7 delete
+HeaderAlternateContentTests refusal variant: alternate branch 7 insert
+HeaderAlternateContentTests refusal variant: alternate branch 8 delete
+HeaderAlternateContentTests refusal variant: alternate branch 8 insert
+HeaderAlternateContentTests refusal variant: alternate branch 9 delete
+HeaderAlternateContentTests refusal variant: alternate branch 9 insert
+HeaderAlternateContentTests refusal variant: workbook-only absPath cannot authorize sheet AlternateContent delete
+HeaderAlternateContentTests refusal variant: workbook-only absPath cannot authorize sheet AlternateContent insert
+HeaderAlternateContentTests alternate-content-choice-fallback-and-namespace-spoofs-reject PASS
+HeaderAlternateContentTests refusal variant: revision relationship revisionHeaders cannot be hidden by removing pointer delete
+HeaderAlternateContentTests refusal variant: revision relationship revisionHeaders cannot be hidden by removing pointer insert
+HeaderAlternateContentTests refusal variant: revision relationship revisionLog cannot be hidden by removing pointer delete
+HeaderAlternateContentTests refusal variant: revision relationship revisionLog cannot be hidden by removing pointer insert
+HeaderAlternateContentTests refusal variant: revision relationship userNames cannot be hidden by removing pointer delete
+HeaderAlternateContentTests refusal variant: revision relationship userNames cannot be hidden by removing pointer insert
+HeaderAlternateContentTests refusal variant: unreferenced revision history must not be hidden by pointer removal standard-path delete
+HeaderAlternateContentTests refusal variant: unreferenced revision history must not be hidden by pointer removal standard-path insert
+HeaderAlternateContentTests refusal variant: unreferenced revision history must not be hidden by pointer removal override-mime delete
+HeaderAlternateContentTests refusal variant: unreferenced revision history must not be hidden by pointer removal override-mime insert
+HeaderAlternateContentTests refusal variant: unreferenced revision history must not be hidden by pointer removal default-mime delete
+HeaderAlternateContentTests refusal variant: unreferenced revision history must not be hidden by pointer removal default-mime insert
+HeaderAlternateContentTests revision-pointer-is-removed-but-revision-relations-reject PASS
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 0 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 0 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 1 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 1 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 2 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 2 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 3 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 3 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 4 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 4 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 5 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 5 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 6 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 6 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 7 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 7 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 8 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 8 insert
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 9 delete
+HeaderAlternateContentTests refusal variant: calcFeatures whitelist variant 9 insert
+HeaderAlternateContentTests refusal variant: workbook-only calculation extension cannot authorize a worksheet extension delete
+HeaderAlternateContentTests refusal variant: workbook-only calculation extension cannot authorize a worksheet extension insert
+HeaderAlternateContentTests calc-features-exact-extension-preserves-only-known-coordinate-free-metadata PASS
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 0 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 0 insert
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 0 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 0 insert
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 1 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 1 insert
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 1 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 1 insert
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 2 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 2 insert
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 2 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 2 insert
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 3 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 3 insert
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 3 delete
+HeaderAlternateContentTests refusal variant: invalid GUID in an otherwise allowed metadata context 3 insert
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 0 delete
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 0 insert
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 1 delete
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 1 insert
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 2 delete
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 2 insert
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 3 delete
+HeaderAlternateContentTests refusal variant: a valid GUID does not authorize a different revision namespace 3 insert
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 0 delete
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 0 insert
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 1 delete
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 1 insert
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 2 delete
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 2 insert
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 3 delete
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 3 insert
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 4 delete
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 4 insert
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 5 delete
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 5 insert
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 6 delete
+HeaderAlternateContentTests refusal variant: a valid GUID is not an allowlist for its enclosing element 6 insert
+HeaderAlternateContentTests refusal variant: a familiar uid attribute name in a foreign namespace remains unsupported delete
+HeaderAlternateContentTests refusal variant: a familiar uid attribute name in a foreign namespace remains unsupported insert
+HeaderAlternateContentTests guid-metadata-requires-exact-namespace-valid-value-and-allowed-context PASS
+HeaderAlternateContentTests refusal variant: unproven defined name binding 0 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 0 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 1 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 1 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 2 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 2 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 3 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 3 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 4 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 4 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 5 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 5 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 6 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 6 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 7 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 7 insert
+HeaderAlternateContentTests refusal variant: unproven defined name binding 8 delete
+HeaderAlternateContentTests refusal variant: unproven defined name binding 8 insert
+HeaderAlternateContentTests filter-database-clips-removes-and-validates-sheet-binding PASS
+HeaderAlternateContentTests refusal variant: bad-cf 0 delete
+HeaderAlternateContentTests refusal variant: bad-cf 0 insert
+HeaderAlternateContentTests refusal variant: bad-cf 1 delete
+HeaderAlternateContentTests refusal variant: bad-cf 1 insert
+HeaderAlternateContentTests refusal variant: bad-cf 2 delete
+HeaderAlternateContentTests refusal variant: bad-cf 2 insert
+HeaderAlternateContentTests refusal variant: bad-cf 3 delete
+HeaderAlternateContentTests refusal variant: bad-cf 3 insert
+HeaderAlternateContentTests refusal variant: bad-cf 4 delete
+HeaderAlternateContentTests refusal variant: bad-cf 4 insert
+HeaderAlternateContentTests duplicate-unique-formatting-intersects-sqref-and-removes-empty-rules PASS
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 0 delete
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 0 insert
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 1 delete
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 1 insert
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 2 delete
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 2 insert
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 3 delete
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 3 insert
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 4 delete
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 4 insert
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 5 delete
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 5 insert
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 6 delete
+HeaderAlternateContentTests refusal variant: ordinary validation unsafe nesting/formula 6 insert
+HeaderAlternateContentTests ordinary-list-validation-clips-count-and-rejects-nesting PASS
+HeaderAlternateContentTests refusal variant: bad-xdv 0 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 0 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 1 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 1 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 2 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 2 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 3 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 3 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 4 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 4 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 5 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 5 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 6 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 6 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 7 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 7 insert
+HeaderAlternateContentTests refusal variant: bad-xdv 8 delete
+HeaderAlternateContentTests refusal variant: bad-xdv 8 insert
+HeaderAlternateContentTests x14-list-validation-clips-count-and-rejects-spoofed-extension PASS
+HeaderAlternateContentTests refusal variant: deleted sort key cannot be dropped or clamped
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 1 delete
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 1 insert
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 2 delete
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 2 insert
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 3 delete
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 3 insert
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 4 delete
+HeaderAlternateContentTests refusal variant: unsupported row-sort structure 4 insert
+HeaderAlternateContentTests row-sort-keeps-retained-keys-and-rejects-deleted-keys PASS
+HeaderAlternateContentTests refusal variant: insertion with numeric formulas still fails closed
+HeaderAlternateContentTests refusal variant: insertion with numeric formulas still fails closed
+HeaderAlternateContentTests refusal variant: insertion with numeric formulas still fails closed
+HeaderAlternateContentTests refusal variant: insertion with numeric formulas still fails closed
+HeaderAlternateContentTests refusal variant: insertion with numeric formulas still fails closed
+HeaderAlternateContentTests numeric-arithmetic-preserves-formulas-cache-and-calculation-chain PASS
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 0 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 0 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 1 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 1 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 2 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 2 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 3 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 3 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 4 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 4 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 5 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 5 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 6 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 6 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 7 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 7 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 8 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 8 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 9 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 9 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 10 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 10 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 11 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 11 insert
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 12 delete
+HeaderAlternateContentTests refusal variant: unsafe/malformed arithmetic 12 insert
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 0 delete
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 0 insert
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 1 delete
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 1 insert
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 2 delete
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 2 insert
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 3 delete
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 3 insert
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 4 delete
+HeaderAlternateContentTests refusal variant: formula attributes are unsafe even in a deleted tail 4 insert
+HeaderAlternateContentTests refusal variant: nested formula XML is not flat arithmetic text delete
+HeaderAlternateContentTests refusal variant: nested formula XML is not flat arithmetic text insert
+HeaderAlternateContentTests refusal variant: cross-sheet reference from an unselected sheet is still rejected delete
+HeaderAlternateContentTests refusal variant: cross-sheet reference from an unselected sheet is still rejected insert
+HeaderAlternateContentTests references-functions-shared-array-and-malformed-arithmetic-reject PASS
+HeaderAlternateContentTests refusal variant: insertion with a calculation chain remains unsupported
+HeaderAlternateContentTests refusal variant: all calculation-chain entries would be removed, so reject before creating an invalid empty chain
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 0 delete
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 0 insert
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 1 delete
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 1 insert
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 2 delete
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 2 insert
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 3 delete
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 3 insert
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 4 delete
+HeaderAlternateContentTests refusal variant: calcChain is not a matching unique formula-location set 4 insert
+HeaderAlternateContentTests calculation-chain-must-match-real-formula-locations PASS
+HeaderAlternateContentTests combined-metadata-edit-preserves-raw-data-and-complete-backup PASS
+HeaderAlternateContentTests PASS assertions=4511 (synthetic OOXML, independent XML/part comparison, complete backup SHA)
+HeaderAlternateContentTests PASS 6.220s
+SimpleErrorPresentationTests PASS assertions=102 (specific rejection cause, single raw block, exact permission/cache/missing semantics)
+SimpleErrorPresentationTests PASS 0.063s
+LateColumnInspectionTests PASS assertions=57; late P9742, exact blank/duplicate headers, full typed lookup export, style-only bounds, 256/257, >100k metadata, stale guard, XLS, cancellation; synthetic fixtures only
+LateColumnInspectionTests PASS 5.841s
+PortableIntegrationTests late-headers-1900 PASS
+PortableIntegrationTests late-headers-1904 PASS
+PortableIntegrationTests stale-real-and-padded-headers PASS
+PortableIntegrationTests engine-default-and-explicit-workspace PASS
+PortableIntegrationTests filtered-pager-keyword-dispose-cancel-failure PASS
+PortableIntegrationTests PASS assertions=897; real OOXML, exact backups, isolated application workspace, pager disposal/cancellation
+PortableIntegrationTests PASS 34.729s
+ALL REQUESTED TEST SUITES PASSED

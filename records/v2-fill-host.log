@@ -1,0 +1,12 @@
+# v2.5 development and verification host (not the target deployment OS)
+Host sample local: 2026-12-08T02:27:52.8068488+08:00
+OS: Windows 10 Pro 10.0.19045 / build 19045, 64-bit
+CPU: Intel Core i5-7200U, 2 physical cores / 4 logical processors
+Total physical memory (KiB): 8253672
+.NET Framework Release=533325, Version=4.8.09037 (.NET Framework 4.8.1)
+PowerShell: Windows PowerShell 5.1.19041.6456
+Test runner CLR banner: 4.0.30319.42000
+Results: x86/core, x86/STA, x64/core, x64/STA, x86/100k, x64/100k all exited 0; six stderr files empty.
+Path setup: temporary job-owned drive mapped to the project; TEMP/TMP set in test process environment only for short Win32 paths. No ACL or host policy changes.
+Data: generated workbook fixtures only; no user workbooks. Each 100k report is one engineering run with OS cache not flushed.
+Not tested: Windows Server 2008 SP2, actual .NET Framework 4.6 runtime installation/run, native target DPI/visual or manual dialogs.

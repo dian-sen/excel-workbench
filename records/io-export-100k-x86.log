@@ -1,0 +1,29 @@
+Diagnostic and repaired-export evidence, 2026-12-05, x86, Windows 10 host
+
+Before repair: a 100000 x 24 direct-export probe reached approximately 90000 rows, with working-set peak 36.20 MiB, then failed with System.IO.IsolatedStorage.IsolatedStorageException: 初始化失败。
+The captured call chain passed through MS.Internal.IO.Packaging.PackagingUtilities, SparseMemoryStream.EnsureIsolatedStoreStream(), SparseMemoryStream.SwitchModeIfNecessary(), ZipIOFileItemStream.Write, DeflateStream.Write, OpenXmlPartWriter.WriteElement, and WorkbookIO.WriteStringRow.
+This implicated System.IO.Packaging's account-scoped IsolatedStorage spill path. No host IsolatedStorage or TEMP ACL was modified. The original application failure record is records/performance-x86-run1.log.
+The obsolete tests/IO-export-rootcause.log was empty; this paragraph is a diagnostic summary, not a verbatim full stack trace.
+
+Repair: ZipArchive(ZipArchiveMode.Create) container; SDK OpenXmlWriter.Create(Stream) writes directly to worksheet ZIP-entry streams; workbook/styles/content types/relationships are emitted without the Packaging container. Atomic temporary-file commit and reopening validation retained.
+
+Command: tests/IORegression/IOProbe.exe 100000
+Environment: TEMP/TMP set only for test process to workspace/tests/IOPrivateTemp.
+The disposable probe generated DiskRows, exported, inspected, then read every output row through WorkbookIO.Read. Its peakMiB is the probe's sampled working set, not a target-OS memory guarantee.
+Job: pwsh-1964bbdf9d954ac4; exit code: 0.
+
+Captured output:
+PROBE rows=100000 columns=24 x86=True
+导出 rows=10000 peakMiB=23.27
+导出 rows=20000 peakMiB=23.30
+导出 rows=30000 peakMiB=23.30
+导出 rows=40000 peakMiB=23.30
+导出 rows=50000 peakMiB=23.30
+导出 rows=60000 peakMiB=23.30
+导出 rows=70000 peakMiB=23.30
+导出 rows=80000 peakMiB=23.30
+导出 rows=90000 peakMiB=23.30
+导出 rows=100000 peakMiB=23.30
+导出校验 rows=100000 peakMiB=23.30
+导出完成 rows=100000 peakMiB=24.66
+PROBE PASS seconds=116.96 readbackRows=100000 peakMiB=24.66

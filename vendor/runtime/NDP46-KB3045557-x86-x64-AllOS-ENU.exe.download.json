@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://download.microsoft.com/download/c/3/a/c3a5200b-d33c-47e9-9d70-2f7c65daad94/NDP46-KB3045557-x86-x64-AllOS-ENU.exe",
+  "finalUrl": "https://download.microsoft.com/download/c/3/a/c3a5200b-d33c-47e9-9d70-2f7c65daad94/NDP46-KB3045557-x86-x64-AllOS-ENU.exe",
+  "bytes": 65444688,
+  "sha256": "b21d33135e67e3486b154b11f7961d8e1cfd7a603267fb60febb4a6feab5cf87",
+  "sha512Base64": "iRj7OrGrALCynAQLoP/weC+Z4expYWjHHpBMcjdorbVhFcSCdrXPDu7u9hUhvEJzc6ZGD/Tbmv2xvF7I3xz+RQ==",
+  "cdnSha512Base64": null,
+  "cdnSha512Matches": null,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T05:40:48Z"
+}

@@ -1,0 +1,64 @@
+ExcelWorkbench automated tests | 2026-12-08T04:20:38 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+SimpleUIWorkflowTests PASS: 50 assertions; real lookup/merge/export/reopen, stale-load rejection, selections, header validation, request snapshot, cancellation, input preservation; heartbeatTicks=22 (not native-dialog, visual or latency acceptance)
+SimpleUIWorkflowTests PASS 5.041s
+SimpleHeaderUIWorkflowTests dialog-contract PASS
+SimpleHeaderUIWorkflowTests cancel-rename-changed-row-refresh PASS
+SimpleHeaderUIWorkflowTests tail-delete-confirmation PASS
+SimpleHeaderUIWorkflowTests nonmodal-heartbeat-worker-cancel PASS
+SimpleHeaderUIWorkflowTests PASS assertions=173; real owned editor/Yes-No confirmation, raw names, changed insert position, first-row retention, source/backup bytes, same-file target-reference-merge refresh, tail deletion and cancellation; nonmodalIOHeartbeat=385 (preview=50, save=284, refresh=51). Not manual visual/DPI/latency acceptance.
+SimpleHeaderUIWorkflowTests PASS 19.289s
+SimpleDataUIWorkflowTests PASS assertions=159; confirmations=5; real fill/date previews, default-No refusal, invalidated plans, real backup commit and all same-source imports refreshed, strict/partial handling, cancellation/close before and after commit, same-file sort flag; heartbeatTicks=15 (synthetic XLSX only; no native-dialog, manual visual, scale or latency acceptance)
+SimpleDataUIWorkflowTests PASS 5.147s
+Usability stage: initialize
+Usability stage: run message loop
+Usability stage: shown
+Usability stage: main help
+Help stage: click HelpButton
+Help stage: created
+Help stage: reading topics
+Help stage: F1 existing
+Help stage: close
+Help stage: F1 reopen
+Usability stage: create source
+Usability stage: imports complete
+Usability stage: export
+Usability stage: open data
+Help stage: click DataHelpButton
+Help stage: created
+Help stage: reading topics
+Help stage: F1 existing
+Help stage: close
+Help stage: F1 reopen
+Usability stage: layout probes
+Layout PASS main 960x640 scale=100% (simulated font/layout)
+Layout PASS main 1180x700 scale=100% (simulated font/layout)
+Layout PASS main 1366x768 scale=100% (simulated font/layout)
+Layout PASS data 960x640 scale=100% (simulated font/layout)
+Layout PASS data 1180x700 scale=100% (simulated font/layout)
+Layout PASS data 1366x768 scale=100% (simulated font/layout)
+Layout PASS main 960x640 scale=125% (simulated font/layout)
+Layout PASS main 1180x700 scale=125% (simulated font/layout)
+Layout PASS main 1366x768 scale=125% (simulated font/layout)
+Layout PASS data 960x640 scale=125% (simulated font/layout)
+Layout PASS data 1180x700 scale=125% (simulated font/layout)
+Layout PASS data 1366x768 scale=125% (simulated font/layout)
+Layout PASS main 960x640 scale=150% (simulated font/layout)
+Layout PASS main 1180x700 scale=150% (simulated font/layout)
+Layout PASS main 1366x768 scale=150% (simulated font/layout)
+Layout PASS data 960x640 scale=150% (simulated font/layout)
+Layout PASS data 1180x700 scale=150% (simulated font/layout)
+Layout PASS data 1366x768 scale=150% (simulated font/layout)
+SimpleUsabilityUIWorkflowTests PASS: 645 assertions; real read-only import/export/date-preview, offline button/F1 help, unchanged source, result/error navigation, fixed actions at 960x640/1180x700/1366x768 with simulated 100/125/150% font/layout scaling; heartbeat=67; not manual visual or native Windows-DPI acceptance
+Usability stage: loop returned
+SimpleUsabilityUIWorkflowTests PASS 13.459s
+Fill layout PASS 960x640, synthetic font/layout scale=100% (not native DPI)
+Fill layout PASS 1024x768, synthetic font/layout scale=100% (not native DPI)
+Fill layout PASS 960x640, synthetic font/layout scale=125% (not native DPI)
+Fill layout PASS 1024x768, synthetic font/layout scale=125% (not native DPI)
+Fill layout PASS 960x640, synthetic font/layout scale=150% (not native DPI)
+Fill layout PASS 1024x768, synthetic font/layout scale=150% (not native DPI)
+Fill layout PASS 960x640, synthetic font/layout scale=200% (not native DPI)
+Fill layout PASS 1024x768, synthetic font/layout scale=200% (not native DPI)
+SimpleFillUIWorkflowTests PASS assertions=29839; actual owned modal entry, controls/PreviewAsync/ExportAsync, independent complete ZIP/XML oracle, 200-row audit/full summary, source SHA/mtime, cancellation/failure/close, simulated 100/125/150/200% layout; heartbeat=88, busyHeartbeat=53. Not native-DPI, manual visual, file-dialog or latency acceptance.
+SimpleFillUIWorkflowTests PASS 17.458s
+ALL REQUESTED TEST SUITES PASSED

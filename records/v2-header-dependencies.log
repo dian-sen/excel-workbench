@@ -1,0 +1,4 @@
+Compiler: Framework C# compiler (language restricted to C# 5)
+Reference profile: .NET Framework 4.6; 18 pinned references; /noconfig /nostdlib+
+C# sources: 22; architectures: x86, x64
+Validation passed. No compilation or output writes performed.

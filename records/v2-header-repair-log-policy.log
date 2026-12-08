@@ -1,0 +1,6 @@
+# ExcelWorkbench 2.4.1 repair evidence policy
+Final runtime run=r5. Earlier r1-r4 logs are historical attempts, including real failed regressions and the original real-corpus no-tail precondition failure; they are retained without changing outcomes.
+Delivery logs are converted to UTF-8 and private project/input paths and workbook filenames are redacted. Original raw byte logs are retained privately outside every package.
+The source and build-input SHA256 manifests are unchanged. No source workbook contents or private workbook files are included in this evidence shipment.
+Scale is one sequential engineering execution per architecture, with OS cache not flushed and process memory sampled every 100 ms; it is not an SLA, absolute memory peak, or target-OS certification.
+Final ZIP/extracted/rebuilt evidence is generated after packaging in the external release directory.

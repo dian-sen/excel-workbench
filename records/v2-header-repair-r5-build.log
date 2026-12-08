@@ -1,0 +1,13 @@
+# Delivery copy: UTF-8; private paths redacted; original raw log retained outside shipment.
+Compiler: Framework C# compiler (language restricted to C# 5)
+Reference profile: .NET Framework 4.6; 18 pinned references; /noconfig /nostdlib+
+C# sources: 31; architectures: x86, x64
+Compiler argument tail: /noconfig | @<PROJECT>\artifacts\v2-4-1-header-repair\x86\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x86)
+Compiler argument tail: /noconfig | @<PROJECT>\artifacts\v2-4-1-header-repair\x86\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x86)
+Compiler argument tail: /noconfig | @<PROJECT>\artifacts\v2-4-1-header-repair\x64\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x64)
+Compiler argument tail: /noconfig | @<PROJECT>\artifacts\v2-4-1-header-repair\x64\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x64)
+Build complete: <PROJECT>\artifacts\v2-4-1-header-repair

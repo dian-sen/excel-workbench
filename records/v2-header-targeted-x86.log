@@ -1,0 +1,14 @@
+ExcelWorkbench automated tests | 2026-12-06T04:14:37 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+SimpleFileActionsTests PASS assertions=79 (injected dialogs and pure ProcessStartInfo/path checks; no native dialogs or external processes)
+SimpleFileActionsTests PASS 0.196s
+SimpleXlsHeaderTests PASS: 36 assertions (real BIFF8 source writeback, exact backups and XLSX export)
+SimpleXlsHeaderTests PASS 7.789s
+SimplePathSafetyTests distinct-identical-content-files PASS
+SimplePathSafetyTests hard-link identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests late-output-alias-at-commit PASS
+SimplePathSafetyTests junction identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests PASS assertions=261 skippedNativeGroups=0
+SimplePathSafetyTests PASS 0.429s
+TemporaryStorageTests PASS assertions=367 (sharedStrings, invalid process TEMP/TMP, fallback, complete exports and messages)
+TemporaryStorageTests PASS 0.573s
+ALL REQUESTED TEST SUITES PASSED

@@ -1,0 +1,7 @@
+ExcelWorkbench 2.4 native EXE startup check 2026-12-06T17:43:32.0009554+08:00
+Scope: new process IDs launched here only; no input files, dialog actions, ACL, global environment or runtime changes.
+PASS x86 version=2.4.0.0 pid=31456 windowHandle=2032424 title=Excel 查重与合并 · 2.4 windowObservedSeconds=2.203 CWD=C:\ SHA256=56FBA29688660310CBB5455EAF627ABCA1FE4C7B18B7475D388617C7BFED792D
+PASS x86 normalCloseExit=0 binaryUnchanged=true
+PASS x64 version=2.4.0.0 pid=20420 windowHandle=11601746 title=Excel 查重与合并 · 2.4 windowObservedSeconds=6.776 CWD=C:\ SHA256=039D97A6453E7E90054AADDD76EF44844F6C8485D4C41685EF52F995417E6085
+PASS x64 normalCloseExit=0 binaryUnchanged=true
+NATIVE STARTUP PASS; help native interaction, SaveFileDialog, Explorer, native DPI and Server2008 remain NOT_TESTED. Input-idle observation is not startup SLA.

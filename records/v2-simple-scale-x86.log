@@ -1,0 +1,6 @@
+ExcelWorkbench automated tests | 2026-12-05T22:17:19 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+SIMPLE WORKLOAD mode=lookup outputRows=100000 sourceColumns=20 deterministic=true includesExport=true
+SIMPLE SCALE lookup PASS runIncludingExportSeconds=74.266 independentReadbackSeconds=46.120 totalSeconds=120.386 cpuSeconds=110.125 sampledWorkingSetMiB=26.9 processLifetimePeakMiB=26.9 allRowsAndCellsVerified=2100000
+SIMPLE WORKLOAD mode=append outputRows=100000 sourceColumns=20 deterministic=true includesExport=true
+SIMPLE SCALE append PASS runIncludingExportSeconds=49.502 independentReadbackSeconds=32.887 totalSeconds=82.389 cpuSeconds=79.375 sampledWorkingSetMiB=26.7 processLifetimePeakMiB=26.9 allRowsAndCellsVerified=2000000
+SimpleWorkflowTests.RunScale PASS assertions=29100351; deterministic full readback; host measurements are not Server 2008 certification; OS cache not flushed.

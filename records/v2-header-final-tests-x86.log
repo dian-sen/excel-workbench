@@ -1,0 +1,70 @@
+ExcelWorkbench automated tests | 2026-12-06T04:29:03 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+NormalizationTests PASS 0.309s
+EngineTests PASS 6.081s
+IOTests PASS: 77 assertions (real OOXML/OLE/BIFF files)
+IOTests PASS 3.994s
+IntegrationTests: PASS (real XLSX fixtures, small acceptance scenarios)
+IntegrationTests PASS 1.902s
+SimpleWorkflowTests lookup-original-columns-selected-reference-no-cartesian PASS
+SimpleWorkflowTests same-workbook-and-same-sheet PASS
+SimpleWorkflowTests exact-identifiers-and-numeric-risk PASS
+SimpleWorkflowTests decimal-canonical-and-exact-text-precision PASS
+SimpleWorkflowTests risky-reference-is-conservative PASS
+SimpleWorkflowTests cleanup-opt-in-no-interior-overclean PASS
+SimpleWorkflowTests append-order-headers-duplicates-internal-blanks PASS
+SimpleWorkflowTests schema-mismatch-is-atomic PASS
+SimpleWorkflowTests input-output-path-protection PASS
+SimpleWorkflowTests cancellation-preserves-existing-output PASS
+SimpleWorkflowTests physical-rows-and-late-extra-column PASS
+SimpleWorkflowTests typed-cells-dates-precision-text-injection PASS
+SimpleWorkflowTests date-format-and-iso-fail-closed PASS
+SimpleWorkflowTests formula-cache-only-and-missing-cache-aborts PASS
+SimpleWorkflowTests preview-bound-and-256-input-columns PASS
+SimpleWorkflowTests PASS assertions=11243 (independent OOXML fixtures and complete result reload)
+SimpleWorkflowTests PASS 6.713s
+HeaderEditingTests required-public-edit-contract PASS
+HeaderEditingTests comparison-only-unicode-normalization-and-ui-parity PASS
+HeaderEditingTests invisible-header-merge-cleans-output-keeps-raw-source-and-data PASS
+HeaderEditingTests visible-mismatch-position-and-count-remain-atomic PASS
+HeaderEditingTests rename-selected-row-backup-and-all-other-parts PASS
+HeaderEditingTests insert-row-shifts-sparse-physical-rows-not-data-values PASS
+HeaderEditingTests delete-only-trailing-headerless-columns PASS
+HeaderEditingTests sheet-view-coordinates-follow-insertion-and-tail-deletion FAIL: 工作簿I/O失败（source.xlsx）：写回校验失败：原始数据、数值类型、格式或公式缓存发生变化。
+HeaderEditingTests frozen-or-split-panes-fail-closed-but-rename-is-safe PASS
+HeaderEditingTests confirmed-plan-display-fields-cannot-enlarge-deletion PASS
+HeaderEditingTests confirmed-plan-detects-same-length-same-mtime-body-change PASS
+HeaderEditingTests stale-raw-header-even-if-normalized-equal-is-rejected PASS
+HeaderEditingTests cancel-lock-readonly-and-invalid-headers-are-safe PASS
+HeaderEditingTests unknown-relations-and-opaque-binaries-explicitly-fail-closed PASS
+HeaderEditingTests complex-reference-shifts-explicitly-fail-closed PASS
+ExcelWorkbench.Tests.exe : System.InvalidOperationException: HeaderEditingTests failures (1):
+At line:1 char:219
++ ... ','x64')) { & (Join-Path (Get-Location) ('artifacts/v2-header-final/' ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (System.InvalidO...s failures (1)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+sheet-view-coordinates-follow-insertion-and-tail-deletion: System.IO.InvalidDataException: 工作簿I/O失败（source.xlsx）：写回校验失败
+：原始数据、数值类型、格式或公式缓存发生变化。 ---> System.IO.InvalidDataException: 写回校验失败：原始数据、数值类型、格式或公式缓存发生变化。
+   在 ExcelWorkbench.WorkbookIO.HeaderCompareEditedRow(RawRow before, RawRow after, Int32 number, SimpleHeaderEditPlan p
+lan, Boolean header) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\src\SimpleH
+eaderEditing.cs:行号 592
+   在 ExcelWorkbench.WorkbookIO.ValidateEditedOoxml(String path, OoxmlHeaderSession session, SimpleSheet selected, Simpl
+eHeaderEditPlan plan, Boolean insert, IDictionary`2 expected, CancellationToken token) 位置 c:\Users\Administrator\Docume
+nts\deepseek-harness\default-workspace\excel-workbench\src\SimpleHeaderEditing.cs:行号 549
+   在 ExcelWorkbench.WorkbookIO.EditSimpleOoxmlHeaders(SimpleSheet selected, IList`1 headers, Boolean insert, Boolean de
+lete, String expectedSha256, String expectedIdentity, CancellationToken token) 位置 c:\Users\Administrator\Documents\deep
+seek-harness\default-workspace\excel-workbench\src\SimpleHeaderEditing.cs:行号 71
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 ExcelWorkbench.HeaderEditingTests.Invoke(Object target, MethodInfo method, Object[] arguments) 位置 c:\Users\Adminis
+trator\Documents\deepseek-harness\default-workspace\excel-workbench\tests\HeaderEditingTests.cs:行号 84
+   在 ExcelWorkbench.HeaderEditingTests.Commit(Object plan, CancellationToken token) 位置 c:\Users\Administrator\Documents
+\deepseek-harness\default-workspace\excel-workbench\tests\HeaderEditingTests.cs:行号 107
+   在 ExcelWorkbench.HeaderEditingTests.ViewCoordinates(String root) 位置 c:\Users\Administrator\Documents\deepseek-harnes
+s\default-workspace\excel-workbench\tests\HeaderEditingTests.cs:行号 294
+   在 ExcelWorkbench.HeaderEditingTests.<>c__DisplayClass1a.<Run>b__5() 位置 c:\Users\Administrator\Documents\deepseek-har
+ness\default-workspace\excel-workbench\tests\HeaderEditingTests.cs:行号 42
+   在 ExcelWorkbench.HeaderEditingTests.Case(String name, Action action, List`1 failures) 位置 c:\Users\Administrator\Docu
+ments\deepseek-harness\default-workspace\excel-workbench\tests\HeaderEditingTests.cs:行号 64
+   在 ExcelWorkbench.HeaderEditingTests.Run() 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\exc
+el-workbench\tests\HeaderEditingTests.cs:行号 50

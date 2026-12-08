@@ -1,0 +1,4 @@
+ExcelWorkbench automated tests | 2026-12-06T00:03:09 | CLR 4.0.30319.42000 | x64 | Microsoft Windows NT 10.0.19045.0
+SimpleUIWorkflowTests PASS: 50 assertions; real lookup/merge/export/reopen, stale-load rejection, selections, header validation, request snapshot, cancellation, input preservation; heartbeatTicks=21 (not native-dialog, visual or latency acceptance)
+SimpleUIWorkflowTests PASS 13.354s
+ALL REQUESTED TEST SUITES PASSED

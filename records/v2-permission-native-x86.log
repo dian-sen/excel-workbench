@@ -1,0 +1,4 @@
+ExcelWorkbench automated tests | 2026-12-06T00:02:20 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+TemporaryStorageTests PASS assertions=367 (sharedStrings, invalid process TEMP/TMP, fallback, complete exports and messages)
+TemporaryStorageTests PASS 3.884s
+ALL REQUESTED TEST SUITES PASSED

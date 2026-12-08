@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://globalcdn.nuget.org/packages/exceldatareader.3.6.0.nupkg",
+  "finalUrl": "https://globalcdn.nuget.org/packages/exceldatareader.3.6.0.nupkg",
+  "bytes": 447263,
+  "sha256": "1db7c885125a4d3f98ca769793335a593e69c2f5598a4fc9dbd541d719603456",
+  "sha512Base64": "pTMkm7tfh638ubFQBAZC1pjTJlsMDgrWZXs0/6GgFPrijF1RfyvM7S1JTQs0Hq6EhJx81lDtdZv7Iqp3RR4zEA==",
+  "cdnSha512Base64": "pTMkm7tfh638ubFQBAZC1pjTJlsMDgrWZXs0/6GgFPrijF1RfyvM7S1JTQs0Hq6EhJx81lDtdZv7Iqp3RR4zEA==",
+  "cdnSha512Matches": true,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T05:34:56Z"
+}

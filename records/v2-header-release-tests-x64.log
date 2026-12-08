@@ -1,0 +1,55 @@
+ExcelWorkbench automated tests | 2026-12-06T04:48:24 | CLR 4.0.30319.42000 | x64 | Microsoft Windows NT 10.0.19045.0
+NormalizationTests PASS 0.084s
+EngineTests PASS 4.250s
+IOTests PASS: 77 assertions (real OOXML/OLE/BIFF files)
+IOTests PASS 2.301s
+IntegrationTests: PASS (real XLSX fixtures, small acceptance scenarios)
+IntegrationTests PASS 0.872s
+SimpleWorkflowTests lookup-original-columns-selected-reference-no-cartesian PASS
+SimpleWorkflowTests same-workbook-and-same-sheet PASS
+SimpleWorkflowTests exact-identifiers-and-numeric-risk PASS
+SimpleWorkflowTests decimal-canonical-and-exact-text-precision PASS
+SimpleWorkflowTests risky-reference-is-conservative PASS
+SimpleWorkflowTests cleanup-opt-in-no-interior-overclean PASS
+SimpleWorkflowTests append-order-headers-duplicates-internal-blanks PASS
+SimpleWorkflowTests schema-mismatch-is-atomic PASS
+SimpleWorkflowTests input-output-path-protection PASS
+SimpleWorkflowTests cancellation-preserves-existing-output PASS
+SimpleWorkflowTests physical-rows-and-late-extra-column PASS
+SimpleWorkflowTests typed-cells-dates-precision-text-injection PASS
+SimpleWorkflowTests date-format-and-iso-fail-closed PASS
+SimpleWorkflowTests formula-cache-only-and-missing-cache-aborts PASS
+SimpleWorkflowTests preview-bound-and-256-input-columns PASS
+SimpleWorkflowTests PASS assertions=11243 (independent OOXML fixtures and complete result reload)
+SimpleWorkflowTests PASS 2.788s
+HeaderEditingTests required-public-edit-contract PASS
+HeaderEditingTests comparison-only-unicode-normalization-and-ui-parity PASS
+HeaderEditingTests invisible-header-merge-cleans-output-keeps-raw-source-and-data PASS
+HeaderEditingTests visible-mismatch-position-and-count-remain-atomic PASS
+HeaderEditingTests rename-selected-row-backup-and-all-other-parts PASS
+HeaderEditingTests insert-row-shifts-sparse-physical-rows-not-data-values PASS
+HeaderEditingTests delete-only-trailing-headerless-columns PASS
+HeaderEditingTests sheet-view-coordinates-follow-insertion-and-tail-deletion PASS
+HeaderEditingTests frozen-or-split-panes-fail-closed-but-rename-is-safe PASS
+HeaderEditingTests confirmed-plan-display-fields-cannot-enlarge-deletion PASS
+HeaderEditingTests confirmed-plan-detects-same-length-same-mtime-body-change PASS
+HeaderEditingTests stale-raw-header-even-if-normalized-equal-is-rejected PASS
+HeaderEditingTests cancel-lock-readonly-and-invalid-headers-are-safe PASS
+HeaderEditingTests newline-and-excel-escape-original-text-survives-all-write-paths PASS
+HeaderEditingTests unknown-relations-and-opaque-binaries-explicitly-fail-closed PASS
+HeaderEditingTests complex-reference-shifts-explicitly-fail-closed PASS
+HeaderEditingTests PASS assertions=1181 (real ZIP/XML fixtures, exact backups and independent package/cell readback)
+HeaderEditingTests PASS 3.933s
+SimpleFileActionsTests PASS assertions=79 (injected dialogs and pure ProcessStartInfo/path checks; no native dialogs or external processes)
+SimpleFileActionsTests PASS 0.154s
+SimpleXlsHeaderTests PASS: 36 assertions (real BIFF8 source writeback, exact backups and XLSX export)
+SimpleXlsHeaderTests PASS 2.546s
+SimplePathSafetyTests distinct-identical-content-files PASS
+SimplePathSafetyTests hard-link identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests late-output-alias-at-commit PASS
+SimplePathSafetyTests junction identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests PASS assertions=261 skippedNativeGroups=0
+SimplePathSafetyTests PASS 0.423s
+TemporaryStorageTests PASS assertions=367 (sharedStrings, invalid process TEMP/TMP, fallback, complete exports and messages)
+TemporaryStorageTests PASS 0.367s
+ALL REQUESTED TEST SUITES PASSED

@@ -1,0 +1,10 @@
+ExcelWorkbench automated tests | 2026-12-06T04:48:42 | CLR 4.0.30319.42000 | x64 | Microsoft Windows NT 10.0.19045.0
+SimpleUIWorkflowTests PASS: 50 assertions; real lookup/merge/export/reopen, stale-load rejection, selections, header validation, request snapshot, cancellation, input preservation; heartbeatTicks=22 (not native-dialog, visual or latency acceptance)
+SimpleUIWorkflowTests PASS 8.867s
+SimpleHeaderUIWorkflowTests dialog-contract PASS
+SimpleHeaderUIWorkflowTests cancel-rename-changed-row-refresh PASS
+SimpleHeaderUIWorkflowTests tail-delete-confirmation PASS
+SimpleHeaderUIWorkflowTests nonmodal-heartbeat-worker-cancel PASS
+SimpleHeaderUIWorkflowTests PASS assertions=173; real owned editor/Yes-No confirmation, raw names, changed insert position, first-row retention, source/backup bytes, same-file target-reference-merge refresh, tail deletion and cancellation; nonmodalIOHeartbeat=313 (preview=48, save=264, refresh=1). Not manual visual/DPI/latency acceptance.
+SimpleHeaderUIWorkflowTests PASS 15.844s
+ALL REQUESTED TEST SUITES PASSED

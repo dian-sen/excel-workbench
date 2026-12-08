@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://globalcdn.nuget.org/packages/microsoft.netframework.referenceassemblies.net46.1.0.3.nupkg",
+  "finalUrl": "https://globalcdn.nuget.org/packages/microsoft.netframework.referenceassemblies.net46.1.0.3.nupkg",
+  "bytes": 19805331,
+  "sha256": "dcbb79bb3868dbfbb64c643116faa63d888ee9eccba0c4e965e9992ed7c4e35d",
+  "sha512Base64": "2DUXmacjqNTXn5FE95qWE6bL22ae0m/0rL/SgK3aWsW6qClDzXVmo0kOLycCh6JV6i3dQU/KMuT2wtrT8EfZiA==",
+  "cdnSha512Base64": "2DUXmacjqNTXn5FE95qWE6bL22ae0m/0rL/SgK3aWsW6qClDzXVmo0kOLycCh6JV6i3dQU/KMuT2wtrT8EfZiA==",
+  "cdnSha512Matches": true,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T05:35:10Z"
+}

@@ -1,0 +1,19 @@
+# ExcelWorkbench 2.4.1 final pre-package runtime evidence
+Run=r5; local date=2026-12-07 UTC+08:00
+STATUS=RUNTIME_PASS; final package/extracted/source-rebuild verification is separate and must finish after packaging.
+Build=C# 5; pinned net46 reference assemblies; 31 production files; 18 references; x86 and x64 PASS
+Core=x86 20 suites PASS; x64 20 suites PASS
+STA=x86 four real-window workflow suites PASS; x64 four suites PASS; includes single raw error block and specific unsupported causes
+SyntheticExtensions=4511 assertions per architecture; legacy HeaderCompatibility=2550 assertions per architecture; ErrorPresentation=102 assertions per architecture
+RealCopies=per architecture four original previews, three controlled derived one-column deletions, one expected comments/VML refusal; 42253939 assertions; original SHA256/mtime unchanged; complete backup SHA256 equals derived pre-edit baseline
+RealOriginals=three already have no data tail, deletion count 0; edit API never invoked on original clones. Derived copies are explicitly labelled and are not called untouched real samples.
+Scale=per architecture 18600195 assertions; three all-cell ZIP/XML readbacks, 100001 rows and 2000020 cells per readback; original backup SHA checked
+ScaleX86=rename/delete 109.617s private16.0MiB working25.1MiB; append63.761s private16.4MiB working26.3MiB; insert175.822s private16.4MiB working26.2MiB; complete suite423.494s
+ScaleX64=rename/delete156.526s private26.6MiB working27.7MiB; append81.250s private26.9MiB working29.0MiB; insert146.550s private27.1MiB working29.3MiB; complete suite493.115s
+Measurement=one sequential engineering run per architecture; cache not flushed; process memory sampled every100ms and stage endpoints; not absolute peak or SLA. Stage timing excludes generation and independent readback; rename also excludes earlier initial Select/Inspect.
+SourceFreeze=62 root application/test/config/manifest files; BuildInputFreeze=368 scripts/vendor files; TestedBinarySnapshot=8 files per architecture
+IndependentStaticReview=PASS for tail SHA256 2744f84aa33383f98c1fb7bfc78a8dfcaea469901de939933b5a7725becb05ed
+Host=Windows10 Pro19045 x64; Framework registryVersion4.8.09037 Release533325 maps to.NET Framework4.8.1; no Office or runtime installation performed
+RuntimeMappingVerified=https://learn.microsoft.com/en-us/dotnet/framework/install/how-to-determine-which-versions-are-installed
+TargetWindowsServer2008SP2=NOT_TESTED; actual.NET4.6=NOT_TESTED; nativeDPI/manualvisual/latencySLA=NOT_TESTED
+Private business workbook files and data values are excluded from packages; raw logs are retained privately, delivery logs converted toUTF8 with private paths redacted.

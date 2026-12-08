@@ -1,0 +1,66 @@
+[
+    {
+        "References":  [
+                           "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Xml.Linq, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "WindowsBase, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35"
+                       ],
+        "FileVersion":  "2.20.0",
+        "ImageRuntimeVersion":  "v4.0.30319",
+        "ProductVersion":  "2.20.0+Branch.release-v2.20.0.Sha.a873d3fbff9bffe179fea62486da950adf5be65d.a873d3fbff9bffe179fea62486da950adf5be65d",
+        "Identity":  "DocumentFormat.OpenXml, Version=2.20.0.0, Culture=neutral, PublicKeyToken=8fb06cb64d019a17",
+        "TargetFramework":  ".NETFramework,Version=v4.6",
+        "Path":  "vendor/lib/DocumentFormat.OpenXml.2.20.0/net46/DocumentFormat.OpenXml.dll",
+        "SHA256":  "379dfb830452b1b7476f1cd3f21423d9f99cf0c84bbf70b1611ba5e53d320f4b"
+    },
+    {
+        "References":  [
+                           "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.IO.Compression, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+                       ],
+        "FileVersion":  "3.6.0.0",
+        "ImageRuntimeVersion":  "v4.0.30319",
+        "ProductVersion":  "3.6.0+e5b7d41b580603c866b9097496139080c0bba105",
+        "Identity":  "ExcelDataReader, Version=3.6.0.0, Culture=neutral, PublicKeyToken=93517dbe6a4012fa",
+        "TargetFramework":  ".NETFramework,Version=v4.5",
+        "Path":  "vendor/lib/ExcelDataReader.3.6.0/net45/ExcelDataReader.dll",
+        "SHA256":  "ea1bcc023ec8b3f076d38d14a708906d57562369391585f8a8c2818d9300b047"
+    },
+    {
+        "References":  [
+                           "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Xml, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a",
+                           "System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "ICSharpCode.SharpZipLib, Version=1.0.0.999, Culture=neutral, PublicKeyToken=1b03e6acf1164f73",
+                           "System.Configuration, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"
+                       ],
+        "FileVersion":  "2.4.1.0",
+        "ImageRuntimeVersion":  "v4.0.30319",
+        "ProductVersion":  "2.0.0.0",
+        "Identity":  "NPOI, Version=2.4.1.0, Culture=neutral, PublicKeyToken=0df73ec7942b34e1",
+        "TargetFramework":  ".NETFramework,Version=v4.5",
+        "Path":  "vendor/lib/NPOI.2.4.1/net45/NPOI.dll",
+        "SHA256":  "7e9c740ef5787bd05986e6c388c6ca67c3c8ea4c5cd81c4f72265be133ce07bf"
+    },
+    {
+        "References":  [
+                           "mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+                           "System.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+                       ],
+        "FileVersion":  "1.3.3.11",
+        "ImageRuntimeVersion":  "v4.0.30319",
+        "ProductVersion":  "1.3.3+1b1ab013ce1df02d8f27cf582197759c614d9126",
+        "Identity":  "ICSharpCode.SharpZipLib, Version=1.3.3.11, Culture=neutral, PublicKeyToken=1b03e6acf1164f73",
+        "TargetFramework":  ".NETFramework,Version=v4.5",
+        "Path":  "vendor/lib/SharpZipLib.1.3.3/net45/ICSharpCode.SharpZipLib.dll",
+        "SHA256":  "c287e9b07a8251828f35914364c89a37db606b0c1d64457f9eb8fa2258f0dee3"
+    }
+]

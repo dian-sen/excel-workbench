@@ -1,0 +1,33 @@
+ExcelWorkbench automated tests | 2026-12-06T00:02:28 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+NormalizationTests PASS 0.080s
+EngineTests PASS 5.644s
+IOTests PASS: 77 assertions (real OOXML/OLE/BIFF files)
+IOTests PASS 1.757s
+IntegrationTests: PASS (real XLSX fixtures, small acceptance scenarios)
+IntegrationTests PASS 1.814s
+SimpleWorkflowTests lookup-original-columns-selected-reference-no-cartesian PASS
+SimpleWorkflowTests same-workbook-and-same-sheet PASS
+SimpleWorkflowTests exact-identifiers-and-numeric-risk PASS
+SimpleWorkflowTests decimal-canonical-and-exact-text-precision PASS
+SimpleWorkflowTests risky-reference-is-conservative PASS
+SimpleWorkflowTests cleanup-opt-in-no-interior-overclean PASS
+SimpleWorkflowTests append-order-headers-duplicates-internal-blanks PASS
+SimpleWorkflowTests schema-mismatch-is-atomic PASS
+SimpleWorkflowTests input-output-path-protection PASS
+SimpleWorkflowTests cancellation-preserves-existing-output PASS
+SimpleWorkflowTests physical-rows-and-late-extra-column PASS
+SimpleWorkflowTests typed-cells-dates-precision-text-injection PASS
+SimpleWorkflowTests date-format-and-iso-fail-closed PASS
+SimpleWorkflowTests formula-cache-only-and-missing-cache-aborts PASS
+SimpleWorkflowTests preview-bound-and-256-input-columns PASS
+SimpleWorkflowTests PASS assertions=11239 (independent OOXML fixtures and complete result reload)
+SimpleWorkflowTests PASS 5.987s
+SimplePathSafetyTests distinct-identical-content-files PASS
+SimplePathSafetyTests hard-link identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests late-output-alias-at-commit PASS
+SimplePathSafetyTests junction identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests PASS assertions=261 skippedNativeGroups=0
+SimplePathSafetyTests PASS 0.333s
+TemporaryStorageTests PASS assertions=367 (sharedStrings, invalid process TEMP/TMP, fallback, complete exports and messages)
+TemporaryStorageTests PASS 0.344s
+ALL REQUESTED TEST SUITES PASSED

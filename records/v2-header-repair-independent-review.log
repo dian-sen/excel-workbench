@@ -1,0 +1,12 @@
+# Delivery copy: UTF-8; private paths redacted; original raw log retained outside shipment.
+# ExcelWorkbench 2.4.1 independent static review
+STATIC_REVIEW PASS; latest focused follow-up completed 2026-12-07T03:31+08:00
+Task=task-10; reviewer=release-audit; original review plus focused follow-up
+ReviewedTailSHA256=2744f84aa33383f98c1fb7bfc78a8dfcaea469901de939933b5a7725becb05ed
+FollowUp=unselected opaque descendant coordinate/formula/relationship checks and strict sheetData scan; byte-preserved unselected parts; original empty extLst retained versus mapping-produced empty removal; target unknown URI remains rejected with diagnostic label
+Scope=SimpleHeaderTailCompatibility.cs; SimpleHeaderEditing.cs; SimpleHeaderCompatibility.cs; independent synthetic and real-copy test oracles
+Findings=no code-supported blocker or major data-safety defect identified
+Checked=exact namespace/URI/structure allowlists; real and orphan revision preflight refusal; name/CF/DV/x14 rectangle intersection; sort-key refusal; numeric-arithmetic-only formulas; exact calcChain membership and inherited sheet binding; retained raw cells and untouched parts
+Checked=private confirmed plan and source SHA/file identity; CreateNew same-directory temporary output; independent temporary validation; cancellation and identity/SHA checks immediately before File.Replace with complete backup; metadata-only and GUI zero-delete boundaries
+Limit=static read-only review only; no compile, tests, private workbook access, runtime installation, native display/DPI or Server 2008 execution performed by reviewer
+RuntimeAcceptance=see separate actual core/STA/real-copy/scale and final package verification logs

@@ -1,0 +1,12 @@
+ExcelWorkbench automated tests | 2026-12-08T04:26:51 | CLR 4.0.30319.42000 | x64 | Microsoft Windows NT 10.0.19045.0
+FILL SCALE parameters targetRows=100000 targetColumns=20 sourceRowsTotal=100000 sourceWorkbooks=2 sourceSheets=4 rowsPerSourceSheet=25000 outputPhysicalColumn=Q maxIndexMiB=64 sampleMs=100
+FILL SCALE one engineering run per architecture; caller must execute architectures sequentially; OS cache NOT FLUSHED; host measurement is not Server2008/net46 certification
+FILL SCALE data exact18digit text keys/candidates; source filter drops every10th physical row; key1001 same-value duplicate; key1002 distinct-value conflict; originalkeys99991/99992 absent; existing output every97th nonfiltered key retained
+FILL SCALE generationSeconds=10.750 (excluded from Preview/Export/readback)
+FILL SCALE expected filled=89070 kept=927 notFound=10002 conflict=1 review=0 sourceFiltered=10000
+FILL SCALE stage=Preview correctness=PASS actualSeconds=60.966 sampledAbsolutePrivateMiB=61.87 sampledAbsoluteWorkingMiB=60.02 sampleMs=100 samples=552; sampled maxima, not guaranteed instantaneous peaks
+FILL SCALE stage=Export correctness=PASS actualSeconds=25.294 sampledAbsolutePrivateMiB=62.46 sampledAbsoluteWorkingMiB=61.01 sampleMs=100 samples=229; sampled maxima, not guaranteed instantaneous peaks
+FILL SCALE stage=independent-full-readback correctness=PASS actualSeconds=40.373 sampledAbsolutePrivateMiB=61.56 sampledAbsoluteWorkingMiB=60.65 sampleMs=100 samples=367; sampled maxima, not guaranteed instantaneous peaks
+FILL SCALE correctness=PASS independentReadbackRows=100000 independentReadbackCells=2100021 assertions=14790167 PreviewSeconds=60.966 ExportSeconds=25.294 independentReadbackSeconds=40.373 maxSampledAbsolutePrivateMiB=62.46 maxSampledAbsoluteWorkingMiB=61.01; oneengineeringrun/cacheunflushed
+SimpleFillScaleTests PASS 137.812s
+ALL REQUESTED TEST SUITES PASSED

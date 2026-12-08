@@ -1,0 +1,24 @@
+ExcelWorkbench 2.5.1 build and archive check
+Result: FINAL DELIVERY CHECK PASS (application build and package integrity only)
+
+Build
+- Compiler: Framework C# compiler; C# language version 5; 18 pinned .NET Framework 4.6 references.
+- x86 application build: PASS, exit 0.
+- x64 application build: PASS, exit 0.
+- Both application FileVersion and ProductVersion: 2.5.1.0.
+- Compiler warning on both architectures: CS0649, SimpleFillForm.ConfirmAction is never assigned and remains null.
+- Test executable build: skipped by request. Automated test suites: not run.
+
+Packages
+- package.ps1 completed with -SkipBuild -SkipTests, exit 0. It verified the decompressed package entries against each internal manifest.
+- ExcelWorkbench-x86.zip: 68,308,996 bytes; SHA256 0d2b57e4891663ab508157103c33ab17473a13b6dfaff381edce570318c21ec2; package tool reported 166 payload files. Independent ZIP listing: 167 entries including SHA256SUMS; required app/config/UI repair doc/NDP46 installer present; test executable absent.
+- ExcelWorkbench-x64.zip: 68,308,917 bytes; SHA256 5dc85b229b12fc1a9ac8c8d00378be8233aafecd5951c17720dd4655447046af; package tool reported 166 payload files. Independent ZIP listing: 167 entries including SHA256SUMS; required app/config/UI repair doc/NDP46 installer present; test executable absent.
+- ExcelWorkbench-source.zip: 128,051,221 bytes; SHA256 eaf1f8009b79816c802f843ce3fc434ec4cf63086fd0f145fa2c7b9893df923b; package tool reported 578 payload files. Independent ZIP listing: 579 entries including SHA256SUMS; includes 32 test source files and both v2.5.1 source/build freeze records.
+- The package output SHA256SUMS lists all three ZIP hashes.
+
+Prior release preservation
+- v2.5 x86 SHA256 unchanged: 2f66fdb9407b478af91c8a91971de2230c3e5818fd2269462e462726d5a871bc.
+- v2.5 x64 SHA256 unchanged: a289c2bff7290568abef21453b0f3448796a9ed7881e56467bfdc1c548e58e9a.
+- v2.5 source SHA256 unchanged: ba0d686ad27349194d1b7b8391cdff99136c8ebc58b8dbe501dd5b60fdafbc06.
+
+Limits: no automated tests or UI screenshot regression were run. Windows Server 2008 SP2/.NET Framework 4.6 runtime, target machine installation, and native DPI layout remain unverified.

@@ -1,0 +1,18 @@
+Compiler: Framework C# compiler (language restricted to C# 5)
+Reference profile: .NET Framework 4.6; 18 pinned references; /noconfig /nostdlib+
+C# sources: 34; architectures: x86, x64
+Compiler argument tail: /noconfig | @<project>/artifacts\v25-r3\build\x86\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x86)
+<project>/src\SimpleFillForm.cs(77,78): warning CS0649: 从未对字段“ExcelWorkbench.SimpleFillForm.ConfirmAction”赋值，字段将一直保持其默认值 null
+Compiler argument tail: /noconfig | @<project>/artifacts\v25-r3\build\x86\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x86)
+<project>/tests\SimpleFillWorkflowTests.cs(37,62): warning CS0649: 从未对字段“ExcelWorkbench.FillFixture.Sheet.TrailingBlankRow”赋值，字段将一直保持其默认值 0
+<project>/tests\SimpleFillWorkflowTests.cs(37,80): warning CS0649: 从未对字段“ExcelWorkbench.FillFixture.Sheet.StyledHeaderColumn”赋值，字段将一直保持其默认值 0
+Compiler argument tail: /noconfig | @<project>/artifacts\v25-r3\build\x64\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x64)
+<project>/src\SimpleFillForm.cs(77,78): warning CS0649: 从未对字段“ExcelWorkbench.SimpleFillForm.ConfirmAction”赋值，字段将一直保持其默认值 null
+Compiler argument tail: /noconfig | @<project>/artifacts\v25-r3\build\x64\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x64)
+<project>/tests\SimpleFillWorkflowTests.cs(37,62): warning CS0649: 从未对字段“ExcelWorkbench.FillFixture.Sheet.TrailingBlankRow”赋值，字段将一直保持其默认值 0
+<project>/tests\SimpleFillWorkflowTests.cs(37,80): warning CS0649: 从未对字段“ExcelWorkbench.FillFixture.Sheet.StyledHeaderColumn”赋值，字段将一直保持其默认值 0
+Build complete: <project>/artifacts\v25-r3\build

@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://globalcdn.nuget.org/packages/npoi.2.4.1.nupkg",
+  "finalUrl": "https://globalcdn.nuget.org/packages/npoi.2.4.1.nupkg",
+  "bytes": 4627463,
+  "sha256": "697c0a0c33fb8e91be67be87f72176575181576aa39babf677f6b89a8089aef2",
+  "sha512Base64": "k6KgsGWQpODQcIo7SwTw4j0be6qILTQlk7xKMEPQjp1Bz3+YaUZSvQ/ePG5vcLKnzGDgGGN1TccvYccmrZU53g==",
+  "cdnSha512Base64": "k6KgsGWQpODQcIo7SwTw4j0be6qILTQlk7xKMEPQjp1Bz3+YaUZSvQ/ePG5vcLKnzGDgGGN1TccvYccmrZU53g==",
+  "cdnSha512Matches": true,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T17:53:12Z"
+}

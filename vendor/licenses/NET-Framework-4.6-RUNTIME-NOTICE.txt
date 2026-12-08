@@ -1,0 +1,14 @@
+Microsoft .NET Framework 4.6 offline runtime
+
+The original Microsoft installer is provided unchanged at:
+vendor/runtime/NDP46-KB3045557-x86-x64-AllOS-ENU.exe
+
+SHA256: b21d33135e67e3486b154b11f7961d8e1cfd7a603267fb60febb4a6feab5cf87
+Official source page: https://www.microsoft.com/en-us/download/details.aspx?id=48137
+Official download URL: https://download.microsoft.com/download/c/3/a/c3a5200b-d33c-47e9-9d70-2f7c65daad94/NDP46-KB3045557-x86-x64-AllOS-ENU.exe
+
+This runtime is Microsoft software and is governed by its own Microsoft license terms supplied with the installer. The MIT licenses in this directory cover only the dependency products explicitly named in their filenames; they do not license the .NET Framework runtime. This notice is not a substitute for the Microsoft license terms.
+
+The installer was downloaded and checked as data, not executed. Its product metadata identifies Microsoft .NET Framework 4.6, file version 4.6.00081.00. The acquisition machine reported its Authenticode signature Valid with a Microsoft Corporation signer and Microsoft Time-Stamp Service timestamp certificate; the original evidence is in vendor/runtime/authenticode-evidence.json.
+
+No standalone runtime EULA was extracted during this build. Review the terms presented by the original Microsoft installer before installation or redistribution. Do not run it automatically.

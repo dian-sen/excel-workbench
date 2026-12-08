@@ -1,0 +1,18 @@
+# Delivery copy: UTF-8; private paths redacted; original raw log retained outside shipment.
+ExcelWorkbench automated tests | 2026-12-07T03:25:29 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+HeaderRealWorkbookTests source01 stage=preview status=NO_OP_IS_NOT_TRAILING_COLUMN_DELETION
+HeaderRealWorkbookTests source02 stage=preview status=NO_OP_IS_NOT_TRAILING_COLUMN_DELETION
+HeaderRealWorkbookTests source03 stage=preview status=NO_OP_IS_NOT_TRAILING_COLUMN_DELETION
+HeaderRealWorkbookTests source04 status=EXPECTED_NOT_SUPPORTED rows=11801 columnsBefore=15 columnsAfter=15 formulas=0 calcChain=0 cfRules=1 ordinaryRules=5 x14Rules=0 previewSeconds=1.136 editSeconds=0.000 verifySeconds=0.000 totalSeconds=4.535 originalSha256=2C542C89653C8D2A773DDC17D7A3FA8BE59FD48D027734C312B1E9651427DC5A backupSha256= editedSha256=
+HeaderRealWorkbookTests coverage absPath=0 calcFeatures=0 filterNames=0 duplicateCF=0 uniqueCF=0 ordinaryDV=0 x14DV=0; missing=absPath,calcFeatures,FilterDatabase,ordinaryDV,x14DV,uniqueCF,duplicateCF; missing families require synthetic-suite evidence.
+ExcelWorkbench.Tests.exe : System.InvalidOperationException: HeaderRealWorkbookTests setup stage=validation status=ANON
+YMOUS_SOURCE_FAILURES_3
+At <PROJECT>\artifacts\v241-verification.ps1:
+21 char:9
++         & $Executable @Arguments 2>&1 | Tee-Object -FilePath $log
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (System.InvalidO...URCE_FAILURES_3:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   在 ExcelWorkbench.HeaderRealWorkbookTests.Run() 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspac
+e\excel-workbench\tests\HeaderRealWorkbookTests.cs:行号 103

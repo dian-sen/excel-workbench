@@ -1,0 +1,11 @@
+{
+  "sourceUrl": "https://globalcdn.nuget.org/packages/documentformat.openxml.2.20.0.nupkg",
+  "finalUrl": "https://globalcdn.nuget.org/packages/documentformat.openxml.2.20.0.nupkg",
+  "bytes": 13453095,
+  "sha256": "053312e1a2a606dcc5bcfcff6cc9f37235a1f43b3745ac907283d3122ce9f768",
+  "sha512Base64": "O5GKKlazSQumCmeEdeFNhytS+A5/xX4p51gY43AcYJAFg34Hryo2RB8cNekw0Vm3BFVoY27+8kA+zhf0GYO1JA==",
+  "cdnSha512Base64": "O5GKKlazSQumCmeEdeFNhytS+A5/xX4p51gY43AcYJAFg34Hryo2RB8cNekw0Vm3BFVoY27+8kA+zhf0GYO1JA==",
+  "cdnSha512Matches": true,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T05:34:49Z"
+}

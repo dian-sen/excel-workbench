@@ -1,0 +1,26 @@
+﻿{
+    "Observed":  "2026-12-06T17:06:47.6248872+08:00",
+    "OS":  {
+               "Caption":  "Microsoft Windows 10 专业版",
+               "Version":  "10.0.19045",
+               "OSArchitecture":  "64 位",
+               "TotalVisibleMemorySize":  8253672
+           },
+    "CPU":  [
+                {
+                    "Name":  "Intel(R) Core(TM) i5-7200U CPU @ 2.50GHz",
+                    "NumberOfCores":  2,
+                    "NumberOfLogicalProcessors":  4
+                }
+            ],
+    "Runtime":  {
+                    "Version":  "4.8.09037",
+                    "Release":  533325
+                },
+    "Volume":  {
+                   "FileSystem":  "NTFS",
+                   "Size":  126227628032,
+                   "SizeRemaining":  26777436160
+               },
+    "Note":  "Windows 10 development host; not Server 2008 certification; no ACL, runtime, global environment or cache flushing changes."
+}

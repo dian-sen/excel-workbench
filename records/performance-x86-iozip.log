@@ -1,0 +1,24 @@
+Command: artifacts/iozip-tests/x86/ExcelWorkbench.Tests.exe --performance all
+Environment: process-local TEMP/TMP=workspace/tests/IOPrivateTemp.
+Job: pwsh-bb98913963684435. Captured output below is appended in delivery order; tests do not flush the OS filesystem cache.
+
+ExcelWorkbench automated tests | 2026-12-05T16:18:32 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+WORKLOAD mode=Append rowsPerSide=100000 columns=20 deterministic=true meanCharsAbout=30.95 bufferMiB=128
+PHASE Append engineSeconds=34.68
+PHASE Append exportAndInternalVerifySeconds=190.26 cpuSeconds=170.59
+  completed input=100000 output=100000 seconds=224.94 path=<workspace>\tests\IOPrivateTemp\ExcelWorkbench-Perf-3c8889e8292242268d023363c05d134c\Append-output.xlsx
+PERF Append 100k x 20 including export completed=True seconds=224.95 peakPrivateMiB=18.5 peakWorkingMiB=29.5
+CORRECTNESS Append PASS rows=100000 businessCells=2000000 allTrueText=true
+WORKLOAD mode=Merge rowsPerSide=100000 columns=20 deterministic=true meanCharsAbout=30.95 bufferMiB=128
+PHASE Merge engineSeconds=54.58
+PHASE Merge exportAndInternalVerifySeconds=383.86 cpuSeconds=302.30
+  completed input=100000 output=50000 seconds=438.44 path=<workspace>\tests\IOPrivateTemp\ExcelWorkbench-Perf-3c8889e8292242268d023363c05d134c\Merge-output.xlsx
+PERF Merge 100k x 20 including export completed=True seconds=438.44 peakPrivateMiB=125.4 peakWorkingMiB=136.7
+CORRECTNESS Merge PASS rows=50000 businessCells=1000000 allTrueText=true
+WORKLOAD mode=Duplicates rowsPerSide=100000 columns=20 deterministic=true meanCharsAbout=30.95 bufferMiB=128
+PHASE Duplicates engineSeconds=55.30
+PHASE Duplicates exportAndInternalVerifySeconds=206.44 cpuSeconds=199.78
+  completed input=100000 output=100000 seconds=261.74 path=<workspace>\tests\IOPrivateTemp\ExcelWorkbench-Perf-3c8889e8292242268d023363c05d134c\Duplicates-output.xlsx
+PERF Duplicates 100k x 20 including export completed=True seconds=261.74 peakPrivateMiB=77.6 peakWorkingMiB=87.1
+CORRECTNESS Duplicates PASS rows=100000 businessCells=2000000 allTrueText=true
+WORKLOAD mode=Lookup rowsPerSide=100000 columns=20 deterministic=true meanCharsAbout=30.95 bufferMiB=128

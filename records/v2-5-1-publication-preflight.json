@@ -1,0 +1,64 @@
+{
+  "result": "PASS - local publication integrity only",
+  "checked_at_utc": "2026-12-08T19:00:08.675488+00:00",
+  "version": "2.5.1.0",
+  "release_archives": {
+    "ExcelWorkbench-x86.zip": {
+      "bytes": 68308996,
+      "sha256": "0d2b57e4891663ab508157103c33ab17473a13b6dfaff381edce570318c21ec2",
+      "payload_files_verified": 166
+    },
+    "ExcelWorkbench-x64.zip": {
+      "bytes": 68308917,
+      "sha256": "5dc85b229b12fc1a9ac8c8d00378be8233aafecd5951c17720dd4655447046af",
+      "payload_files_verified": 166
+    },
+    "ExcelWorkbench-source.zip": {
+      "bytes": 128051221,
+      "sha256": "eaf1f8009b79816c802f843ce3fc434ec4cf63086fd0f145fa2c7b9893df923b",
+      "payload_files_verified": 578
+    }
+  },
+  "prior_v2_5_archives": "all 3 original hashes unchanged",
+  "freeze_records_verified": {
+    "records/v2-5-1-source-freeze.log": 68,
+    "records/v2-5-1-build-inputs.log": 368
+  },
+  "original_source_payload_files": 578,
+  "original_payload_changes": [
+    "README.md",
+    "docs/install-and-target-verification.md",
+    "docs/v2-4-test-report.md",
+    "docs/v2-5-1-ui-repair.md",
+    "samples/README.md"
+  ],
+  "added_files": [
+    ".gitattributes",
+    ".gitignore",
+    "docs/github-publication.md",
+    "docs/v2-5-1-release-notes.md",
+    "records/history-v2.4/extracted-x64-tests.log",
+    "records/history-v2.4/extracted-x64-ui.log",
+    "records/history-v2.4/extracted-x86-tests.log",
+    "records/history-v2.4/extracted-x86-ui.log",
+    "records/history-v2.4/final-verification.log",
+    "records/history-v2.4/rebuilt-x64-tests.log",
+    "records/history-v2.4/rebuilt-x64-ui.log",
+    "records/history-v2.4/rebuilt-x86-tests.log",
+    "records/history-v2.4/rebuilt-x86-ui.log",
+    "records/history-v2.4/source-rebuild.log",
+    "records/history-v2.4/交付说明.md",
+    "records/io-export-100k-x86.log",
+    "records/performance-x86-iozip.log",
+    "records/v2-5-1-final-verification.log",
+    "records/v2-5-1-publication-preflight.json",
+    "records/v2-5-1-release-assets-SHA256SUMS"
+  ],
+  "local_markdown_links_checked": 239,
+  "credential_pattern_files_checked": 254,
+  "credential_pattern_matches": 0,
+  "automated_tests": "NOT RUN",
+  "gui_regression": "NOT RUN",
+  "windows_server_2008_sp2_and_actual_net46": "NOT TESTED",
+  "github_upload": "not covered by this local preflight; verify remote after upload"
+}

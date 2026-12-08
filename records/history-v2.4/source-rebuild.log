@@ -1,0 +1,12 @@
+﻿Compiler: Framework C# compiler (language restricted to C# 5)
+Reference profile: .NET Framework 4.6; 18 pinned references; /noconfig /nostdlib+
+C# sources: 30; architectures: x86, x64
+Compiler argument tail: /noconfig | @C:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\verify-v24-20261206\rebuilt\x86\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x86)
+Compiler argument tail: /noconfig | @C:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\verify-v24-20261206\rebuilt\x86\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x86)
+Compiler argument tail: /noconfig | @C:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\verify-v24-20261206\rebuilt\x64\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x64)
+Compiler argument tail: /noconfig | @C:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\verify-v24-20261206\rebuilt\x64\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x64)
+Build complete: C:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\verify-v24-20261206\rebuilt

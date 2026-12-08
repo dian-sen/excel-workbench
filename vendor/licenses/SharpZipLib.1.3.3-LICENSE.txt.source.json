@@ -1,0 +1,14 @@
+{
+  "sourceUrl": "https://cdn.jsdelivr.net/gh/icsharpcode/SharpZipLib@1b1ab013ce1df02d8f27cf582197759c614d9126/LICENSE.txt",
+  "finalUrl": "https://cdn.jsdelivr.net/gh/icsharpcode/SharpZipLib@1b1ab013ce1df02d8f27cf582197759c614d9126/LICENSE.txt",
+  "bytes": 1072,
+  "sha256": "d7fbbc16f871bf24fa5624c7eaf945054b778985f32676dcacba41fddca61133",
+  "sha512Base64": "nGHzO0Q9nayRRVqZYgzIBoCkYwnZ4ehRgczgNjQz7sTQFp8yFzI2drrVRL0OyxdYj5FtgwVlWDPq1ekva1ipgw==",
+  "cdnSha512Base64": null,
+  "cdnSha512Matches": null,
+  "tls": "OpenSSL 3.5.8 25 Aug 2026",
+  "acquiredUtc": "2026-12-05T18:24:23Z",
+  "upstreamUrl": "https://github.com/icsharpcode/SharpZipLib/blob/1b1ab013ce1df02d8f27cf582197759c614d9126/LICENSE.txt",
+  "repositoryCommit": "1b1ab013ce1df02d8f27cf582197759c614d9126",
+  "license": "MIT"
+}

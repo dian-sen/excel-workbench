@@ -1,0 +1,114 @@
+# Delivery copy: UTF-8; private paths redacted; original raw log retained outside shipment.
+ExcelWorkbench automated tests | 2026-12-07T03:05:23 | CLR 4.0.30319.42000 | x86 | Microsoft Windows NT 10.0.19045.0
+NormalizationTests PASS 0.075s
+EngineTests PASS 4.430s
+IOTests PASS: 77 assertions (real OOXML/OLE/BIFF files)
+IOTests PASS 3.921s
+IntegrationTests: PASS (real XLSX fixtures, small acceptance scenarios)
+IntegrationTests PASS 0.510s
+SimpleWorkflowTests lookup-original-columns-selected-reference-no-cartesian PASS
+SimpleWorkflowTests same-workbook-and-same-sheet PASS
+SimpleWorkflowTests exact-identifiers-and-numeric-risk PASS
+SimpleWorkflowTests decimal-canonical-and-exact-text-precision PASS
+SimpleWorkflowTests risky-reference-is-conservative PASS
+SimpleWorkflowTests cleanup-opt-in-no-interior-overclean PASS
+SimpleWorkflowTests append-order-headers-duplicates-internal-blanks PASS
+SimpleWorkflowTests schema-mismatch-is-atomic PASS
+SimpleWorkflowTests input-output-path-protection PASS
+SimpleWorkflowTests cancellation-preserves-existing-output PASS
+SimpleWorkflowTests physical-rows-and-late-extra-column PASS
+SimpleWorkflowTests typed-cells-dates-precision-text-injection PASS
+SimpleWorkflowTests date-format-and-iso-fail-closed PASS
+SimpleWorkflowTests formula-cache-only-and-missing-cache-aborts PASS
+SimpleWorkflowTests preview-bound-and-256-input-columns PASS
+SimpleWorkflowTests PASS assertions=11244 (independent OOXML fixtures and complete result reload)
+SimpleWorkflowTests PASS 1.971s
+HeaderEditingTests required-public-edit-contract PASS
+HeaderEditingTests comparison-only-unicode-normalization-and-ui-parity PASS
+HeaderEditingTests invisible-header-merge-cleans-output-keeps-raw-source-and-data PASS
+HeaderEditingTests visible-mismatch-position-and-count-remain-atomic PASS
+HeaderEditingTests rename-selected-row-backup-and-all-other-parts PASS
+HeaderEditingTests insert-row-shifts-sparse-physical-rows-not-data-values PASS
+HeaderEditingTests delete-only-trailing-headerless-columns PASS
+HeaderEditingTests sheet-view-coordinates-follow-insertion-and-tail-deletion PASS
+HeaderEditingTests frozen-counts-and-split-twips-follow-safe-display-mapping PASS
+HeaderEditingTests confirmed-plan-display-fields-cannot-enlarge-deletion PASS
+HeaderEditingTests confirmed-plan-detects-same-length-same-mtime-body-change PASS
+HeaderEditingTests stale-raw-header-even-if-normalized-equal-is-rejected PASS
+HeaderEditingTests cancel-lock-readonly-and-invalid-headers-are-safe PASS
+HeaderEditingTests newline-and-excel-escape-original-text-survives-all-write-paths PASS
+HeaderEditingTests unknown-relations-and-opaque-binaries-explicitly-fail-closed PASS
+HeaderEditingTests complex-reference-shifts-explicitly-fail-closed PASS
+HeaderEditingTests PASS assertions=1331 (real ZIP/XML fixtures, exact backups and independent package/cell readback)
+HeaderEditingTests PASS 4.369s
+SimpleFileActionsTests PASS assertions=81 (injected dialogs and pure ProcessStartInfo/path checks; no native dialogs or external processes)
+SimpleFileActionsTests PASS 0.134s
+SimpleXlsHeaderTests PASS: 91 assertions (real BIFF8 source writeback, exact backups and XLSX export)
+SimpleXlsHeaderTests PASS 6.476s
+SimplePathSafetyTests distinct-identical-content-files PASS
+SimplePathSafetyTests hard-link identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests late-output-alias-at-commit PASS
+SimplePathSafetyTests junction identity/output-protection/duplicate/different-sheets PASS
+SimplePathSafetyTests PASS assertions=261 skippedNativeGroups=0
+SimplePathSafetyTests PASS 0.261s
+TemporaryStorageTests PASS assertions=367 (sharedStrings, invalid process TEMP/TMP, fallback, complete exports and messages)
+TemporaryStorageTests PASS 0.237s
+SimpleDateConversionTests: 1225 checks passed.
+SimpleDateConversionTests PASS 0.024s
+SimpleDataEditingTests blank-is-not-zero-null-or-joiner PASS
+SimpleDataEditingTests xlsx-fill-exact-types-display-and-opaque-preservation PASS
+SimpleDataEditingTests strict-and-explicit-partial-never-copy-risk-formula-error PASS
+SimpleDataEditingTests dates-five-spellings-native1900-and-followup-export PASS
+SimpleDataEditingTests dates-five-spellings-native1904-and-followup-export PASS
+SimpleDataEditingTests misstyled-date-code-warns-real2234-and-ambiguity-block PASS
+SimpleDataEditingTests confirmed-plan-is-private-snapshot-not-display-fields PASS
+SimpleDataEditingTests sha-identity-lock-readonly-and-cancellation-fail-safe PASS
+SimpleDataEditingTests bounded-preview-physical-maxrows-and-merged-data PASS
+SimpleDataEditingTests biff8-fill-date-strict-partial-and-backups PASS
+SimpleDataEditingTests PASS assertions=295; independent OOXML/NPOI readback, original backups, no shell/Excel automation
+SimpleDataEditingTests PASS 1.241s
+SimpleSelfSortTests default-off-and-far-physical-pairs-move-whole-typed-rows PASS
+SimpleSelfSortTests same-column-excludes-self-by-physical-row-not-relative-index PASS
+SimpleSelfSortTests cross-sheet-and-cross-column-status-is-a-membership-not-b-group PASS
+SimpleSelfSortTests cleanup-risk-blank-long-text-and-leading-zero-stability PASS
+SimpleSelfSortTests native-hardlink-alias-and-different-file-rejection PASS
+SimpleSelfSortTests cancel-preserves-prior-result-and-source PASS
+ExcelWorkbench.Tests.exe : System.InvalidOperationException: real-biff8-source-grouping: ExcelWorkbench.TemporaryStorag
+eException: 无法创建或写入程序缓存工作目录。此错误发生在程序缓存目录，不代表所选 Excel 文件没有读取权限。
+At <PROJECT>\artifacts\v241-verification.ps1:
+21 char:9
++         & $Executable @Arguments 2>&1 | Tee-Object -FilePath $log
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (System.InvalidO...Excel 文件没有读取权限。:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+<PROJECT>\artifacts\v241-temp\ExcelWorkbench-
+self-sort-2de6551ae9ed4bc38dbe6138635117b3\ExcelWorkbench-simple-6f2cfee02cdf4c69924eaf021c5df208\io_9d09a962eef74cfc95
+edf0a357db40c2：指定的路径或文件名太长，或者两者都太长。完全限定文件名必须少于 260 个字符，并且目录名必须少于 248 个字符。
+请将整个程序移动到可写目录后重试。 ---> System.IO.PathTooLongException: 指定的路径或文件名太长，或者两者都太长。完全限定文件名必须少于 260 个字符，并且目录名必须少于 248 个字符。
+   在 System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost
+)
+   在 System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   在 System.IO.Directory.CreateDirectory(String path)
+   在 ExcelWorkbench.AppTemp.CreateDirectoryFromCandidates(IList`1 parents, String prefix) 位置 c:\Users\Administrator\Doc
+uments\deepseek-harness\default-workspace\excel-workbench\src\AppTemp.cs:行号 54
+   --- 内部异常堆栈跟踪的结尾 ---
+   在 ExcelWorkbench.WorkbookIO.InspectSimple(String path, Int32 headerRow, Int32 previewRows, String workDirectory, Can
+cellationToken token) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\src\Simple
+WorkbookIO.cs:行号 185
+   在 ExcelWorkbench.SimpleWorkflow.RunContext.ValidateSnapshots() 位置 c:\Users\Administrator\Documents\deepseek-harness\
+default-workspace\excel-workbench\src\SimpleWorkflow.cs:行号 395
+   在 ExcelWorkbench.SimpleWorkflow.RunContext.Execute() 位置 c:\Users\Administrator\Documents\deepseek-harness\default-wo
+rkspace\excel-workbench\src\SimpleWorkflow.cs:行号 298
+   在 ExcelWorkbench.SimpleWorkflow.Run(SimpleRequest request, IProgress`1 progress, CancellationToken token) 位置 c:\User
+s\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\src\SimpleWorkflow.cs:行号 28
+   在 ExcelWorkbench.SimpleSelfSortTests.RunAndVerify(SimpleRequest request, IList`1 expected, IDictionary`2 status) 位置 
+c:\Users\Administrator\Documents\deepseek-harness\default-workspace\excel-workbench\tests\SimpleSelfSortTests.cs:行号 46
+   在 ExcelWorkbench.SimpleSelfSortTests.Biff(String root) 位置 c:\Users\Administrator\Documents\deepseek-harness\default-
+workspace\excel-workbench\tests\SimpleSelfSortTests.cs:行号 130
+   在 ExcelWorkbench.SimpleSelfSortTests.<>c__DisplayClasse.<Run>b__6() 位置 c:\Users\Administrator\Documents\deepseek-har
+ness\default-workspace\excel-workbench\tests\SimpleSelfSortTests.cs:行号 33
+   在 ExcelWorkbench.SimpleSelfSortTests.Case(String name, Action body, List`1 failures) 位置 c:\Users\Administrator\Docum
+ents\deepseek-harness\default-workspace\excel-workbench\tests\SimpleSelfSortTests.cs:行号 21
+   在 ExcelWorkbench.SimpleSelfSortTests.Run() 位置 c:\Users\Administrator\Documents\deepseek-harness\default-workspace\ex
+cel-workbench\tests\SimpleSelfSortTests.cs:行号 34

@@ -1,0 +1,12 @@
+Compiler: Framework C# compiler (language restricted to C# 5)
+Reference profile: .NET Framework 4.6; 18 pinned references; /noconfig /nostdlib+
+C# sources: 27; architectures: x86, x64
+Compiler argument tail: /noconfig | @<workspace>/excel-workbench\artifacts\v2-data-release\x86\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x86)
+Compiler argument tail: /noconfig | @<workspace>/excel-workbench\artifacts\v2-data-release\x86\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x86)
+Compiler argument tail: /noconfig | @<workspace>/excel-workbench\artifacts\v2-data-release\x64\ExcelWorkbench.rsp
+Compiling ExcelWorkbench (x64)
+Compiler argument tail: /noconfig | @<workspace>/excel-workbench\artifacts\v2-data-release\x64\ExcelWorkbench.Tests.rsp
+Compiling ExcelWorkbench.Tests (x64)
+Build complete: <workspace>/excel-workbench\artifacts\v2-data-release
