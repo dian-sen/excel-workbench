@@ -1,19 +1,22 @@
-# ExcelWorkbench v2.5.1 交付说明
+# ExcelWorkbench v2.5.1 发行包说明
 
-本次交付针对回填窗口与主窗口的选择框、文字和五行预览布局。旧版 v2.5 压缩包未修改。
+程序版本仍为 **2.5.1.0**。本次补齐 GitHub 已编译应用附件，按是否附带 .NET 安装器区分，原应用 EXE、配置与四个 DLL 不变。
 
-## 文件
+## 应用下载
 
-- ExcelWorkbench-x86.zip：32 位 Windows；也可用于启用 WOW64 的 64 位 Windows。大小 68,308,996 字节，SHA256 0d2b57e4891663ab508157103c33ab17473a13b6dfaff381edce570318c21ec2。
-- ExcelWorkbench-x64.zip：64 位 Windows。大小 68,308,917 字节，SHA256 5dc85b229b12fc1a9ac8c8d00378be8233aafecd5951c17720dd4655447046af。
-- ExcelWorkbench-source.zip：源码和离线构建依赖，包含测试源码，不含构建产物。大小 128,051,221 字节，SHA256 eaf1f8009b79816c802f843ce3fc434ec4cf63086fd0f145fa2c7b9893df923b。
-- 三个 ZIP 的 SHA256 清单见[发行附件哈希](../records/v2-5-1-release-assets-SHA256SUMS)；构建与包清单核对范围见[核验日志](../records/v2-5-1-final-verification.log)。GitHub Release 中也提供 SHA256SUMS 和 final-verification.log 附件。
-- 这三个 ZIP 保留原交付字节。仓库文档在公开整理时修正了旧版本标题和测试程序说明，并补充下载、许可与文件校验指引；应用源码、构建脚本、第三方依赖和示例与该发行源码快照保持一致。详见[公开整理说明](github-publication.md)。
+| 架构 | 不含安装器 | 含微软 .NET 4.6 离线安装器 |
+|---|---|---|
+| x86 | [ExcelWorkbench-x86-no-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x86-no-net46.zip)，2,924,648 字节 | [ExcelWorkbench-x86-with-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x86-with-net46.zip)，68,302,651 字节 |
+| x64 | [ExcelWorkbench-x64-no-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x64-no-net46.zip)，2,924,572 字节 | [ExcelWorkbench-x64-with-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x64-with-net46.zip)，68,302,573 字节 |
 
-## .NET Framework 4.6 安装器
+源码附件 [ExcelWorkbench-source.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-source.zip) 保留原交付字节，128,051,221 字节；GitHub 自动生成的 Source code 快照与它都不是编译程序。当前包的 SHA256 见[五个 ZIP 清单](../records/v2-5-1-package-variants-SHA256SUMS)。旧三包记录保留为历史证据，不代表本次包名和外层哈希。
 
-包内 NDP46-KB3045557-x86-x64-AllOS-ENU.exe 是微软原始完整离线运行时。目标机已经安装兼容的完整 .NET Framework 4.x 时，不必运行它；如果没有兼容运行时，ExcelWorkbench.exe 无法启动，应用不会自动安装运行时。需要安装时先核对文件签名/哈希，再由管理员按安装器指引处理先决条件和重启。
+## .NET 与准入
 
-## 本轮验证边界
+所有应用包均需要系统已有兼容的完整 .NET Framework 4.6+。with-net46 附带微软原始安装器，供管理员在缺少运行时时按需核对签名、哈希后安装；它不会自动运行。no-net46 只移除安装器及其附属资料，仍保留所需 DLL。未知来源 EXE 被禁时两种包都会受策略约束，需管理员审核放行或采用[受限云桌面的其他路线](restricted-cloud-desktop.md)。
 
-x86/x64 应用均编译为产品版本 2.5.1.0。应用 ZIP 内文件清单和 SHA256 已由打包脚本核对。按用户要求没有运行自动化测试套件，应用包也没有测试执行文件。Windows Server 2008 SP2、真实 .NET 4.6 目标运行和原生 DPI 实机验收未完成。
+## 核验范围
+
+[本次打包核验](../records/v2-5-1-package-variants-verification.json)包含四个应用 ZIP 的 CRC、内层清单、逐文件 SHA256、PE 架构、六项程序/配置/DLL 与原冻结构建的字节一致性、安装器包含/排除及源码原样复制。历史[应用构建日志](../records/v2-5-1-final-verification.log)保留；未重新编译应用，未运行自动化测试、GUI 回归或真实 Server2012 / Server2008 / .NET4.6 / 原生DPI 验收。
+
+本次重新压缩应用包并修订包内说明，故外层哈希与旧应用 ZIP 不同；原始旧 ZIP 未修改，源码快照未变。程序功能沿用 v2.5.1 界面修订。详细对应关系见[公开整理说明](github-publication.md)。

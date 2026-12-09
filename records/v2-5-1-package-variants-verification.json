@@ -1,0 +1,57 @@
+{
+  "result": "PASS - packaging integrity only",
+  "application_version": "2.5.1.0",
+  "assets": [
+    {
+      "name": "ExcelWorkbench-x86-no-net46.zip",
+      "bytes": 2924648,
+      "sha256": "d02712a132766b7b6f008cc773829dcddf30e7b1abcc59285e1d77217d21d93b",
+      "entries": 163,
+      "architecture": "x86",
+      "installer_included": false,
+      "six_runtime_payload_files_byte_identical": true,
+      "inner_crc_manifest_and_sha256": "PASS"
+    },
+    {
+      "name": "ExcelWorkbench-x86-with-net46.zip",
+      "bytes": 68302651,
+      "sha256": "aa16b4af5cf151d3bf11f330cfd4ccb017cd66d9de15e092df966c543db14cb1",
+      "entries": 168,
+      "architecture": "x86",
+      "installer_included": true,
+      "six_runtime_payload_files_byte_identical": true,
+      "inner_crc_manifest_and_sha256": "PASS"
+    },
+    {
+      "name": "ExcelWorkbench-x64-no-net46.zip",
+      "bytes": 2924572,
+      "sha256": "1fbe252e5377a4fe47fe414434c0671b1028b975d942f020e3eddf8c772cd5be",
+      "entries": 163,
+      "architecture": "x64",
+      "installer_included": false,
+      "six_runtime_payload_files_byte_identical": true,
+      "inner_crc_manifest_and_sha256": "PASS"
+    },
+    {
+      "name": "ExcelWorkbench-x64-with-net46.zip",
+      "bytes": 68302573,
+      "sha256": "657fb47cebbfe497796486aff859960ee56277de829ebfabe84bbdf7f459483c",
+      "entries": 168,
+      "architecture": "x64",
+      "installer_included": true,
+      "six_runtime_payload_files_byte_identical": true,
+      "inner_crc_manifest_and_sha256": "PASS"
+    },
+    {
+      "name": "ExcelWorkbench-source.zip",
+      "bytes": 128051221,
+      "sha256": "eaf1f8009b79816c802f843ce3fc434ec4cf63086fd0f145fa2c7b9893df923b",
+      "original_source_snapshot_unchanged": true
+    }
+  ],
+  "compiled_payload": "existing v2.5.1 frozen x86/x64 builds; no recompilation",
+  "application_tests": "NOT RUN",
+  "gui_regression": "NOT RUN",
+  "target_server2012": "NOT TESTED",
+  "original_release_archives_unchanged": true
+}

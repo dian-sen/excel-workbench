@@ -6,17 +6,20 @@ ExcelWorkbench 用于 Excel 数据查重、按顺序合并表格，以及按匹�
 
 ## 下载 v2.5.1
 
-从 [v2.5.1 正式发布页](https://github.com/dian-sen/excel-workbench/releases/tag/v2.5.1)下载完整 ZIP：
+从 [v2.5.1 正式发布页](https://github.com/dian-sen/excel-workbench/releases/tag/v2.5.1)下载**已编译的应用 ZIP**。每种架构提供两种包：
 
-| 发行附件 | 适用场景 | 大小（字节） |
-|---|---|---:|
-| [ExcelWorkbench-x86.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x86.zip) | 32 位 Windows；也适用于启用 WOW64 的 64 位 Windows | 68,308,996 |
-| [ExcelWorkbench-x64.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x64.zip) | 64 位 Windows | 68,308,917 |
-| [ExcelWorkbench-source.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-source.zip) | 原始源码快照、测试源码、脚本、离线依赖和运行时资源 | 128,051,221 |
+| 架构 | 不含 .NET 安装器：已有兼容运行时时选用 | 含 .NET 4.6 离线安装器：供管理员按需安装 |
+|---|---|---|
+| x86（32 位，或 64 位 Windows 的 WOW64） | [下载精简包，2,924,648 字节](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x86-no-net46.zip) | [下载含安装器包，68,302,651 字节](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x86-with-net46.zip) |
+| x64（64 位 Windows） | [下载精简包，2,924,572 字节](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x64-no-net46.zip) | [下载含安装器包，68,302,573 字节](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x64-with-net46.zip) |
 
-下载后核对 Release 附件 **SHA256SUMS**；仓库也保存[三个 ZIP 的原始哈希](records/v2-5-1-release-assets-SHA256SUMS)和[构建及归档核验日志](records/v2-5-1-final-verification.log)。各 ZIP 内有独立文件清单。仓库根目录的 [SHA256SUMS](SHA256SUMS)用于核对本次公开整理后的仓库文件。
+两种包包含相同的已编译程序、配置和四个 DLL。**不含安装器 ≠ 无需 .NET**：所有版本都需要系统已安装兼容的完整 .NET Framework 4.6+。含安装器版也不会自动安装运行时，更不能解除云桌面的 EXE 白名单限制。
 
-应用包包含主程序、配置、所需 DLL、说明、示例、第三方许可和 .NET 4.6 离线安装器，**不包含测试执行文件**。源码仓库包含测试源码。本次公开整理更新了文档，原始发行 ZIP 保持原字节；两者的对应关系见[公开整理说明](docs/github-publication.md)。
+开发者可下载[原始离线源码包，128,051,221 字节](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-source.zip)。GitHub 自动提供的 “Source code (zip/tar.gz)” 是源码快照，不是已编译程序。
+
+下载后核对 [Release SHA256SUMS](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/SHA256SUMS)，仓库保留[当前五个 ZIP 的哈希](records/v2-5-1-package-variants-SHA256SUMS)和[包内容核验](records/v2-5-1-package-variants-verification.json)。各应用 ZIP 内也有逐文件清单。仓库根目录的 [SHA256SUMS](SHA256SUMS)核对当前仓库文件。
+
+应用包还保留说明、示例和第三方许可，**不含测试执行文件**；仅 with-net46 包附带 .NET 安装器。源码包保留原交付字节，本次应用包只调整运行时资源和包内说明，程序二进制未变。详见[公开整理说明](docs/github-publication.md)。
 
 ## 主要功能
 
@@ -31,11 +34,11 @@ v2.5.1 调整选择框宽度、滚轮行为、文字换行和前五行预览布�
 
 1. 下载与 Windows 位数匹配的 x86 或 x64 ZIP，核对 SHA256 后完整解压到有读写权限的短路径，例如 C:/ExcelWorkbench。保留 EXE、配置、DLL 及随包资源。
 2. 目标机需要**完整 .NET Framework 4.6 或更高兼容版本**，且该运行时须支持目标 Windows。已有兼容版本时，无需运行随包安装器，也不要降级现有较新版本。
-3. 如果没有兼容运行时，**ExcelWorkbench.exe 无法启动**；程序不会自动安装 .NET。包内 [NDP46 离线安装器](vendor/runtime/NDP46-KB3045557-x86-x64-AllOS-ENU.exe)是微软原始完整运行时。需要安装时，由管理员核验其哈希、数字签名并按提示处理前置条件和重启。来源与条款见[运行时说明](vendor/licenses/NET-Framework-4.6-RUNTIME-NOTICE.txt)和[微软下载页](https://www.microsoft.com/en-us/download/details.aspx?id=48137)。
+3. 如果没有兼容运行时，**ExcelWorkbench.exe 无法启动**；程序不会自动安装 .NET。with-net46 包附带 [NDP46 离线安装器](vendor/runtime/NDP46-KB3045557-x86-x64-AllOS-ENU.exe)，no-net46 包不附带它。需要安装时，由管理员核验其哈希、数字签名并按提示处理前置条件和重启。来源与条款见[运行时说明](vendor/licenses/NET-Framework-4.6-RUNTIME-NOTICE.txt)和[微软下载页](https://www.microsoft.com/en-us/download/details.aspx?id=48137)。
 4. 双击解压目录中的 ExcelWorkbench.exe。程序在自身目录下创建“结果”和“工作目录”，请预留读写权限及足够磁盘空间。
 5. 按 **F1** 或点击“帮助 / F1”打开离线新手帮助。查看导出的 xlsx 需要系统已关联相应的表格软件。
 
-终端使用者无需安装 Office、开发工具或 NuGet，也无需联网。[安装与目标机验证说明](docs/install-and-target-verification.md)包含访问错误、备份恢复和目标机检查步骤。
+终端使用者无需安装 Office、开发工具或 NuGet，也无需联网。[安装与目标机验证说明](docs/install-and-target-verification.md)包含访问错误、备份恢复和目标机检查步骤。若组织禁止未知 EXE，先阅读[受限 Server 2012 云桌面可用路线](docs/restricted-cloud-desktop.md)：精简包也需要程序准入，不能用扩展直接启动被拦截的桌面程序。
 
 ## 快速使用
 

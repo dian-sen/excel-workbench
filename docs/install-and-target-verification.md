@@ -6,11 +6,11 @@
 
 - 技术基线：**C# 5、WinForms、完整 .NET Framework 4.6**。编译固定 net46 参考程序集；目标系统为 **Windows Server 2008 SP2 完整桌面安装，非 R2、非 Server Core**。未装 SP2 的 Server 2008 不在目标范围。
 - 运行无需 Microsoft Office、ACE/OLEDB、Excel COM、浏览器或 WebView2。输出可在有查看软件的另一台机器打开；“打开结果文件”按钮依赖 Windows 的 `.xlsx` 文件关联。
-- `ExcelWorkbench-x86.zip`：用于 32 位 Windows，也可在具备 WOW64 的 64 位 Windows 运行。
-- `ExcelWorkbench-x64.zip`：只用于 64 位 Windows。x86/x64 功能相同；两者都保留 100000 行 / 256 输入列等限制，x64 不代表无限内存或无限规模。
+- x86 应用包：用于 32 位 Windows，也可在具备 WOW64 的 64 位 Windows 运行；分为 `ExcelWorkbench-x86-no-net46.zip` 与 `ExcelWorkbench-x86-with-net46.zip`。
+- x64 应用包：只用于 64 位 Windows；分为 `ExcelWorkbench-x64-no-net46.zip` 与 `ExcelWorkbench-x64-with-net46.zip`。x86/x64 功能相同，都保留 100000 行 / 256 输入列等限制。架构选择看 Windows 位数，不看 Excel 位数。
 - `ExcelWorkbench-source.zip`：供维护者离线构建，另含源码、测试、脚本、固定 NuGet 资产与 net46 参考程序集。终端使用者不需要 SDK、NuGet 或编译器。
 
-应用包应完整解压，保留主程序 `ExcelWorkbench.exe`、`ExcelWorkbench.exe.config`、`DocumentFormat.OpenXml.dll`、`ExcelDataReader.dll`、`NPOI.dll`、`ICSharpCode.SharpZipLib.dll`，以及文档、示例、许可证和原始离线运行时。v2.5.1 应用包不含测试执行文件；测试源码在源码包与本仓库的 `tests/` 中。不要混用不同构建目录的 EXE 和 DLL。固定依赖与来源详见[离线依赖证据](dependency-evidence.md)。
+应用包应完整解压，保留主程序 `ExcelWorkbench.exe`、`ExcelWorkbench.exe.config`、`DocumentFormat.OpenXml.dll`、`ExcelDataReader.dll`、`NPOI.dll`、`ICSharpCode.SharpZipLib.dll`，以及文档、示例和许可证；仅 with-net46 版另含原始离线运行时安装器。v2.5.1 应用包不含测试执行文件；测试源码在源码包与本仓库的 `tests/` 中。不要混用不同构建目录的 EXE 和 DLL。固定依赖与来源详见[离线依赖证据](dependency-evidence.md)。
 
 ## v2.4 默认目录和访问限制
 
@@ -25,7 +25,7 @@
 1. 在传输前后核对 ZIP 外层 `SHA256SUMS`，解压后再核对包内清单。旧系统没有 `Get-FileHash` 时，可在验证机使用可信的 SHA256 工具，或使用目标机可用的 `certutil -hashfile <文件> SHA256`；命令不可用时记录未核验，不把它写为通过。
 2. 完整解压到普通账号可读写的短路径目录，例如 `C:\ExcelWorkbench`（仅为路径示例，仍以本机权限为准），以便创建“结果”“工作目录”及相应文件。避免目录层级过深；.NET 4.6 仍受传统 Windows 路径长度限制。保留输入快照、磁盘中间结果、临时输出、校验及源文件完整备份空间，所需空间会随表格宽度和内容增长。
 3. 检查目标机是否已有兼容的完整 .NET Framework 4.x。若已有能在该系统运行的版本（包括较高版本），这个应用无需再运行包内的 NDP46 安装器；不要把较新兼容版本降级。该应用不会自动安装或替用户更改系统运行时。
-4. 如果没有兼容的完整运行时，ExcelWorkbench.exe 将无法启动，Windows 会提示缺少 .NET Framework；先按管理员维护流程安装兼容运行时，再启动程序。确需安装 .NET 4.6 时，核对包内[微软原始离线安装器](../vendor/runtime/NDP46-KB3045557-x86-x64-AllOS-ENU.exe)的哈希与签名，由管理员运行并按提示完成前置条件和必要重启。安装器包含 x86/x64；微软下载页列出 Windows Server 2008 SP2 支持，但本项目尚未在该系统实机验证。
+4. 如果没有兼容的完整运行时，ExcelWorkbench.exe 将无法启动，Windows 会提示缺少 .NET Framework；先按管理员维护流程安装兼容运行时，再启动程序。确需安装 .NET 4.6 时，no-net46 包需另由管理员获取安装器；with-net46 包中可核对[微软原始离线安装器](../vendor/runtime/NDP46-KB3045557-x86-x64-AllOS-ENU.exe)的哈希与签名，由管理员运行并按提示完成前置条件和必要重启。安装器包含 x86/x64；微软下载页列出 Windows Server 2008 SP2 支持，但本项目尚未在该系统实机验证。
 5. 使用普通业务账号双击主程序，应进入“Excel 查重与合并 · 2.5.1”。在“配置任务”选择查重 / 合并；底部保存位置、开始、取消保持固定，在“结果与详情”查看预览或原始错误。检查默认目录创建和 F1 / 帮助按钮，再按[示例入门](../samples/README.md)完成一次小数据导出。此处是验收步骤，并非已运行的证明。
 
 原始运行时文件 SHA256：
