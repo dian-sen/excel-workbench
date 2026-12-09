@@ -41,17 +41,14 @@
       "installer_included": true,
       "six_runtime_payload_files_byte_identical": true,
       "inner_crc_manifest_and_sha256": "PASS"
-    },
-    {
-      "name": "ExcelWorkbench-source.zip",
-      "bytes": 128051221,
-      "sha256": "eaf1f8009b79816c802f843ce3fc434ec4cf63086fd0f145fa2c7b9893df923b",
-      "original_source_snapshot_unchanged": true
     }
   ],
   "compiled_payload": "existing v2.5.1 frozen x86/x64 builds; no recompilation",
   "application_tests": "NOT RUN",
   "gui_regression": "NOT RUN",
   "target_server2012": "NOT TESTED",
-  "original_release_archives_unchanged": true
+  "original_release_archives_unchanged": true,
+  "source_distribution": "Repository main branch plus GitHub-generated main ZIP; source is not a separate Release attachment.",
+  "release_asset_count": 4,
+  "source_zip_upload": "NOT A RELEASE ASSET"
 }

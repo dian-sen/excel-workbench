@@ -15,11 +15,11 @@ ExcelWorkbench 用于 Excel 数据查重、按顺序合并表格，以及按匹�
 
 两种包包含相同的已编译程序、配置和四个 DLL。**不含安装器 ≠ 无需 .NET**：所有版本都需要系统已安装兼容的完整 .NET Framework 4.6+。含安装器版也不会自动安装运行时，更不能解除云桌面的 EXE 白名单限制。
 
-开发者可下载[原始离线源码包，128,051,221 字节](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-source.zip)。GitHub 自动提供的 “Source code (zip/tar.gz)” 是源码快照，不是已编译程序。
+开发者可从[仓库源码和资源](https://github.com/dian-sen/excel-workbench/tree/main)浏览，或下载[GitHub 自动生成的 main 源码归档](https://github.com/dian-sen/excel-workbench/archive/refs/heads/main.zip)。归档含完整源码、离线依赖和运行时资源，不是已编译程序；解压后可按根目录 SHA256SUMS 核对文件。
 
-下载后核对 [Release SHA256SUMS](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/SHA256SUMS)，仓库保留[当前五个 ZIP 的哈希](records/v2-5-1-package-variants-SHA256SUMS)和[包内容核验](records/v2-5-1-package-variants-verification.json)。各应用 ZIP 内也有逐文件清单。仓库根目录的 [SHA256SUMS](SHA256SUMS)核对当前仓库文件。
+下载应用后核对 [Release SHA256SUMS](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/SHA256SUMS)，仓库保留[四个应用 ZIP 的哈希](records/v2-5-1-package-variants-SHA256SUMS)和[包内容核验](records/v2-5-1-package-variants-verification.json)。各应用 ZIP 内也有逐文件清单。GitHub 源码归档不作为 Release 附件；解压后可用仓库根目录的 [SHA256SUMS](https://github.com/dian-sen/excel-workbench/blob/main/SHA256SUMS)核对其每个文件。
 
-应用包还保留说明、示例和第三方许可，**不含测试执行文件**；仅 with-net46 包附带 .NET 安装器。源码包保留原交付字节，本次应用包只调整运行时资源和包内说明，程序二进制未变。详见[公开整理说明](docs/github-publication.md)。
+应用包还保留说明、示例和第三方许可，**不含测试执行文件**；仅 with-net46 包附带 .NET 安装器。源码和运行资源保留在公开仓库及其 main 源码归档，本次应用包只调整运行时资源和包内说明，程序二进制未变。详见[公开整理说明](docs/github-publication.md)。
 
 ## 主要功能
 

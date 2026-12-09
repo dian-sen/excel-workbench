@@ -9,7 +9,7 @@
 | x86 | [ExcelWorkbench-x86-no-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x86-no-net46.zip)，2,924,648 字节 | [ExcelWorkbench-x86-with-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x86-with-net46.zip)，68,302,651 字节 |
 | x64 | [ExcelWorkbench-x64-no-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x64-no-net46.zip)，2,924,572 字节 | [ExcelWorkbench-x64-with-net46.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-x64-with-net46.zip)，68,302,573 字节 |
 
-源码附件 [ExcelWorkbench-source.zip](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/ExcelWorkbench-source.zip) 保留原交付字节，128,051,221 字节；GitHub 自动生成的 Source code 快照与它都不是编译程序。当前包的 SHA256 见[五个 ZIP 清单](../records/v2-5-1-package-variants-SHA256SUMS)。旧三包记录保留为历史证据，不代表本次包名和外层哈希。
+源码与运行资源可从[公开仓库](https://github.com/dian-sen/excel-workbench/tree/main)浏览，或下载[GitHub 自动生成的 main 源码归档](https://github.com/dian-sen/excel-workbench/archive/refs/heads/main.zip)；两者都不是编译程序，归档解压后可按仓库根目录 SHA256SUMS 核对文件。本 Release 只附四个已编译应用包；外层哈希见[四包清单](../records/v2-5-1-package-variants-SHA256SUMS)。
 
 ## .NET 与准入
 

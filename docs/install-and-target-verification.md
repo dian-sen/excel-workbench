@@ -8,7 +8,7 @@
 - 运行无需 Microsoft Office、ACE/OLEDB、Excel COM、浏览器或 WebView2。输出可在有查看软件的另一台机器打开；“打开结果文件”按钮依赖 Windows 的 `.xlsx` 文件关联。
 - x86 应用包：用于 32 位 Windows，也可在具备 WOW64 的 64 位 Windows 运行；分为 `ExcelWorkbench-x86-no-net46.zip` 与 `ExcelWorkbench-x86-with-net46.zip`。
 - x64 应用包：只用于 64 位 Windows；分为 `ExcelWorkbench-x64-no-net46.zip` 与 `ExcelWorkbench-x64-with-net46.zip`。x86/x64 功能相同，都保留 100000 行 / 256 输入列等限制。架构选择看 Windows 位数，不看 Excel 位数。
-- `ExcelWorkbench-source.zip`：供维护者离线构建，另含源码、测试、脚本、固定 NuGet 资产与 net46 参考程序集。终端使用者不需要 SDK、NuGet 或编译器。
+- 源码和构建资源在[公开仓库](https://github.com/dian-sen/excel-workbench/tree/main)，也可下载[GitHub 自动生成的 main 源码归档](https://github.com/dian-sen/excel-workbench/archive/refs/heads/main.zip)。终端使用者不需要 SDK、NuGet 或编译器；源码归档不是编译程序。
 
 应用包应完整解压，保留主程序 `ExcelWorkbench.exe`、`ExcelWorkbench.exe.config`、`DocumentFormat.OpenXml.dll`、`ExcelDataReader.dll`、`NPOI.dll`、`ICSharpCode.SharpZipLib.dll`，以及文档、示例和许可证；仅 with-net46 版另含原始离线运行时安装器。v2.5.1 应用包不含测试执行文件；测试源码在源码包与本仓库的 `tests/` 中。不要混用不同构建目录的 EXE 和 DLL。固定依赖与来源详见[离线依赖证据](dependency-evidence.md)。
 
@@ -97,4 +97,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\package.ps1 -S
 
 GUI 测试需要交互式完整桌面。性能用例需单独运行，并在[2.5 验证记录](<v2-5-test-report.md>)记录方法、命令与实际结果；普通回归通过不等于规模性能已经测过。[2.3 测试报告](v2-3-test-report.md)仅是历史记录。`-ExecutionPolicy Bypass` 仅作用于本次进程，不持久修改主机策略。
 
-构建使用 C# 5、`/noconfig /nostdlib+` 和固定 net46 引用，不下载、不 restore、不运行安装器。封装默认输出 `dist` 中的 x86、x64、source 三个 ZIP 及外层清单；ZIP 内也有清单。已有同名 ZIP 时脚本拒绝覆盖，重复封装应使用新的 `-OutputRoot`。v2.5.1 的应用构建和归档核验见[本轮核验日志](../records/v2-5-1-final-verification.log)和[界面修订范围](v2-5-1-ui-repair.md)，本轮未编译或执行测试程序。[2.5 验证记录](v2-5-test-report.md)与[2.4 报告](v2-4-test-report.md)均为历史记录；未记录的项目保持待验证。
+构建使用 C# 5、`/noconfig /nostdlib+` 和固定 net46 引用，不下载、不 restore、不运行安装器。维护者可在源码仓库执行离线构建；打包脚本在完整 Windows 项目树中默认输出 x86、x64 和 source 三个本地 ZIP 及各自清单。当前 GitHub Release 只附四种 x86/x64 已编译应用包；源码由仓库 main 分支和 GitHub 自动归档提供。已有同名 ZIP 时脚本拒绝覆盖，重复封装应使用新的 `-OutputRoot`。v2.5.1 的应用构建和归档核验见[本轮核验日志](../records/v2-5-1-final-verification.log)和[界面修订范围](v2-5-1-ui-repair.md)，本轮未编译或执行测试程序。[2.5 验证记录](v2-5-test-report.md)与[2.4 报告](v2-4-test-report.md)均为历史记录；未记录的项目保持待验证。
