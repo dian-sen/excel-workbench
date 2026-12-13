@@ -1,0 +1,12 @@
+"use strict";
+var fs=require('fs'),path=require('path'),assert=require('assert'),acorn=require('./acorn.js');
+var root=path.resolve(__dirname,'..'),items=['policy.js','vendor/jszip.min.js','xlsx-io.js','blank.js','core.js','data-tools.js','pipeline.js','app.js'];
+items.forEach(function(name){var code=fs.readFileSync(path.join(root,name),'utf8');acorn.parse(code,{ecmaVersion:5,sourceType:'script'});console.log('PASS ES5 syntax '+name);});
+var page=fs.readFileSync(path.join(root,'ExcelWorkbench-Local.html'),'utf8'),resources=[];
+assert.ok(!/<script[^>]+src=|<link[^>]+rel=["']stylesheet/i.test(page));
+assert.ok(page.indexOf("connect-src 'none'")>=0);
+var runtime=items.map(function(n){return fs.readFileSync(path.join(root,n),'utf8');}).join('\n');
+assert.ok(!/\b(?:fetch|XMLHttpRequest|WebSocket|sendBeacon|localStorage|indexedDB)\s*(?:\(|\.|\[)/.test(runtime),'runtime network/storage API unexpectedly used');
+var matches=page.match(/<script>[\s\S]*?<\/script>/g)||[];assert.equal(matches.length,8);
+matches.forEach(function(tag,i){acorn.parse(tag.replace(/^<script>/,'').replace(/<\/script>$/,''),{ecmaVersion:5});});
+console.log('PASS standalone has 8 ES5 inline scripts, no external stylesheet/scripts and connect-src none');

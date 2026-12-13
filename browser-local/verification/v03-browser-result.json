@@ -1,0 +1,30 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.61",
+    "revision": "@933a6f1fcbadb6aa7d2048f66b7228145e38e68d",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.5"
+  },
+  "passed": [
+    "two local data tools tabs and explicit offline defaults",
+    "date strict blocks ambiguity, invalid values and formulas at the action area",
+    "partial dates require explicit choice, retain invalid values and export native dates",
+    "date rule input invalidates old result and generated download",
+    "two-column strict protects blank cached formula and precision risk",
+    "two-column partial fills both directions, normalizes safe formats and keeps row order",
+    "different-column validation and typing invalidation stay by action",
+    "native1904 dates and hidden/filter rows preserved through date and column exports",
+    "reset restores defaults and result states",
+    "large date/columns core results preview only20 and export all32768 rows",
+    "narrow viewport retains five usable tabs without document overflow",
+    "exported precise ISO seconds reimport and remain usable for column cleanup",
+    "offline network, no uncaught errors and original hashes unchanged"
+  ],
+  "failed": [],
+  "errors": [],
+  "requests": [
+    "file:///ExcelWorkbench-Local.html"
+  ],
+  "htmlSha256": "e82c212c64b5301b066d37f16b38e8d2499b3bb3fa250c47213e9e6c6baee39a"
+}

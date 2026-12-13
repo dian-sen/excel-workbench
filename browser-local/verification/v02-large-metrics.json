@@ -1,0 +1,41 @@
+{
+  "input": {
+    "rows": 32768,
+    "largeInputXmlBytes": 59210064,
+    "largeCompressedBytes": 2613686
+  },
+  "export": {
+    "rows": 32769,
+    "last": {
+      "A32769": "10000000000000032768",
+      "B32769": "离线数据编号-1-abcdefghijklmnopqrstuvwxyz",
+      "C32769": "离线数据编号-2-abcdefghijklmnopqrstuvwxyz",
+      "D32769": "327.68",
+      "E32769": "46306",
+      "F32769": "离线数据编号-5-abcdefghijklmnopqrstuvwxyz",
+      "G32769": "离线数据编号-6-abcdefghijklmnopqrstuvwxyz",
+      "H32769": "离线数据编号-7-abcdefghijklmnopqrstuvwxyz",
+      "I32769": "离线数据编号-8-abcdefghijklmnopqrstuvwxyz",
+      "J32769": "离线数据编号-9-abcdefghijklmnopqrstuvwxyz",
+      "K32769": "离线数据编号-10-abcdefghijklmnopqrstuvwxyz",
+      "L32769": "离线数据编号-11-abcdefghijklmnopqrstuvwxyz",
+      "M32769": "离线数据编号-12-abcdefghijklmnopqrstuvwxyz",
+      "N32769": "离线数据编号-13-abcdefghijklmnopqrstuvwxyz",
+      "O32769": "离线数据编号-14-abcdefghijklmnopqrstuvwxyz",
+      "P32769": "离线数据编号-15-abcdefghijklmnopqrstuvwxyz",
+      "Q32769": "20000000000000032768",
+      "R32769": "离线数据编号-17-abcdefghijklmnopqrstuvwxyz",
+      "S32769": "离线数据编号-18-abcdefghijklmnopqrstuvwxyz",
+      "T32769": "离线数据编号-19-abcdefghijklmnopqrstuvwxyz",
+      "U32769": "已填入（候选同值）",
+      "V32769": "1",
+      "W32769": "large-source.xlsx / 来源 第32769行"
+    },
+    "worksheetBytes": 30314175,
+    "sharedBytes": 5989037,
+    "blobBytes": 2928742
+  },
+  "loadMs": 31102,
+  "previewMs": 666,
+  "exportMs": 13103
+}

@@ -1,0 +1,28 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.61",
+    "revision": "@933a6f1fcbadb6aa7d2048f66b7228145e38e68d",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.5"
+  },
+  "passed": [
+    "offline standalone startup, ES5 local assets and scopes note",
+    "preview error is close to action, actionable and scrolled into view",
+    "bulk merge same Sheet1, missing files, deduplication, positional 2/4/3 widths",
+    "same-sheet self check excludes current row and groups duplicates first",
+    "format metadata, 20-digit text, custom decimals and mixed date systems survive export",
+    "fill transfers source cell format and preserves existing 20-digit target",
+    "hidden worksheets explicitly chosen, hidden rows and Excel filters do not omit records",
+    "fractional header error remains by action and does not silently truncate",
+    "32768 rows with input XML over24MiB: preview only20, complete download and last row",
+    "download XML limit error stays near download and explains recovery",
+    "no external network, uncaught error or source-file mutation"
+  ],
+  "failed": [],
+  "errors": [],
+  "requests": [
+    "file:///ExcelWorkbench-Local.html"
+  ],
+  "actualOS": "Windows 10; Server2012/Chrome49/109 NOT_TESTED"
+}

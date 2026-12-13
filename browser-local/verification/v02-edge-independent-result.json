@@ -1,0 +1,13 @@
+{
+  "checks": 8,
+  "passed": [
+    "1904month-only",
+    "1904elapsed36hours",
+    "leadingdotdate",
+    "literalrichrunboundary",
+    "cached20digittext",
+    "customformatnewline",
+    "exponentdate",
+    "all260columns"
+  ]
+}

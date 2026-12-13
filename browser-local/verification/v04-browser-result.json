@@ -1,0 +1,30 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.61",
+    "revision": "@933a6f1fcbadb6aa7d2048f66b7228145e38e68d",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.5"
+  },
+  "passed": [
+    "self-contained offline help and null preservation default",
+    "independent multicolumn dates export exact types and unchanged ID",
+    "multi-selection clearing errors near action; rules invalidate download",
+    "strict multicell dates preserve ambiguity precision0 and partial explicit null",
+    "1904 native dates retain time across two selected columns",
+    "each merge postprocess works alone without reimport",
+    "merge then columns dates compare consumes previous results",
+    "order change invalidates download and compare before dates sees earlier values",
+    "strict chain stop exposes skipped stages and no intermediate download",
+    "two-column blanks consistently apply opt-in null and protect0false",
+    "fill only-empty shares blank and explicit null policy",
+    "selfcompare blank keys excluded and null default can match as text",
+    "32768 rows four-date columns20 preview and complete131072 audit export",
+    "reset cancels pending async preview and protects stale output",
+    "narrow viewport and offline no network or uncaught failures"
+  ],
+  "failed": [],
+  "errors": [],
+  "htmlSha256": "b38c000df86a2cbf96a5fffbc8fb56a52780663e5083b4af4f42a85e87d5f003",
+  "sourceHashesUnchanged": true
+}

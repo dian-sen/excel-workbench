@@ -15,6 +15,8 @@ ExcelWorkbench 用于 Excel 数据查重、按顺序合并表格，以及按匹�
 
 两种包包含相同的已编译程序、配置和四个 DLL。**不含安装器 ≠ 无需 .NET**：所有版本都需要系统已安装兼容的完整 .NET Framework 4.6+。含安装器版也不会自动安装运行时，更不能解除云桌面的 EXE 白名单限制。
 
+> 受限云桌面无法安装 EXE 时，仓库另含**离线浏览器版 v0.4.1**：只需一个 HTML，用 Chrome/Edge 打开即可查重、合并、回填和日期整理，不安装、不联网、不上传工作簿。见 [浏览器版说明](browser-local/README.md) 与 [v0.4.1 验证记录](browser-local/VERIFICATION-v0.4.1.md)。
+
 开发者可从[仓库源码和资源](https://github.com/dian-sen/excel-workbench/tree/main)浏览，或下载[GitHub 自动生成的 main 源码归档](https://github.com/dian-sen/excel-workbench/archive/refs/heads/main.zip)。归档含完整源码、离线依赖和运行时资源，不是已编译程序；解压后可按根目录 SHA256SUMS 核对文件。
 
 下载应用后核对 [Release SHA256SUMS](https://github.com/dian-sen/excel-workbench/releases/download/v2.5.1/SHA256SUMS)，仓库保留[四个应用 ZIP 的哈希](records/v2-5-1-package-variants-SHA256SUMS)和[包内容核验](records/v2-5-1-package-variants-verification.json)。各应用 ZIP 内也有逐文件清单。GitHub 源码归档不作为 Release 附件；解压后可用仓库根目录的 [SHA256SUMS](https://github.com/dian-sen/excel-workbench/blob/main/SHA256SUMS)核对其每个文件。
@@ -96,6 +98,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\build.ps1 -Ski
 | [scripts](scripts/) | 离线构建、打包和发布核验脚本 |
 | [tests](tests/) | 回归测试源码 |
 | [docs](docs/) | 用法、安装、兼容性、版本与依赖记录 |
+| [browser-local](browser-local/) | 离线浏览器版 v0.4.1 源码、单文件 HTML、验证脚本与合成样例 |
 | [samples](samples/) | 两张人工构造的入门工作簿及说明 |
 | [vendor](vendor/) | 固定构建包、参考程序集、DLL、许可与微软运行时安装器 |
 | [records](records/) | 冻结清单、依赖元数据和核验记录 |

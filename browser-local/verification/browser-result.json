@@ -1,0 +1,38 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.61",
+    "revision": "@933a6f1fcbadb6aa7d2048f66b7228145e38e68d",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.5"
+  },
+  "passed": [
+    "standalone startup, resources and capability check",
+    "typed XLSX parsing keeps text tails, literal formula text, rich runs, cache risk and date",
+    "shared strings preserve exact long IDs, leading zeros, literal formulas and OOXML escapes",
+    "read export read roundtrip and text cells are written literally",
+    "reject not-a-zip.xlsx",
+    "reject bad-xml.xlsx",
+    "reject bad-missing-sheet.xlsx",
+    "reject bad-no-cache.xlsx",
+    "reject bad-array.xlsx",
+    "reject bad-path.xlsx",
+    "reject bad-dtd.xlsx",
+    "reject bad-crc.xlsx",
+    "1904 dates and conservative scientific numeric precision",
+    "fractional headers are rejected; longest sheet names and 259-column results export",
+    "load FileReader, two source sheets, filtered fill into Q and real download",
+    "settings invalidate preview and revoke old download",
+    "two-table compare and download keeps target order",
+    "merge keeps source order and internal blank rows",
+    "same sheet compare is rejected with explicit cause",
+    "reset releases loaded files and rows",
+    "no remote requests or uncaught browser errors"
+  ],
+  "failed": [],
+  "errors": [],
+  "requests": [
+    "file:///ExcelWorkbench-Local.html"
+  ],
+  "actualOS": "Windows host; target Server 2012 and old Chrome NOT_TESTED"
+}

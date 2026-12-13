@@ -1,0 +1,28 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.61",
+    "revision": "@933a6f1fcbadb6aa7d2048f66b7228145e38e68d",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.5"
+  },
+  "passed": [
+    "typed values, dates, formula risk and shared strings still read correctly",
+    "reject malformed/unsafe workbook not-a-zip.xlsx",
+    "reject malformed/unsafe workbook bad-xml.xlsx",
+    "reject malformed/unsafe workbook bad-missing-sheet.xlsx",
+    "reject malformed/unsafe workbook bad-no-cache.xlsx",
+    "reject malformed/unsafe workbook bad-array.xlsx",
+    "reject malformed/unsafe workbook bad-path.xlsx",
+    "reject malformed/unsafe workbook bad-dtd.xlsx",
+    "reject malformed/unsafe workbook bad-crc.xlsx",
+    "duplicate import skipped; same physical selfcheck not bypassed; reset tab consistent",
+    "all-hidden workbook never auto-selects a target",
+    "long names and 256column source export all260 self-check columns"
+  ],
+  "failed": [],
+  "errors": [],
+  "requests": [
+    "file:///ExcelWorkbench-Local.html"
+  ]
+}

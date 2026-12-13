@@ -1,0 +1,25 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.61",
+    "revision": "@933a6f1fcbadb6aa7d2048f66b7228145e38e68d",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.5"
+  },
+  "passed": [
+    "default concise audit and self-contained v0.4.1",
+    "120000 rows beyond former row and output cell caps with no success audit",
+    "detail mode change invalidates download and reset defaults back to samples",
+    "sampling cap is global but actual strict1205 problems remain blocked",
+    "none audit still protects every problem after1000 and exports no detail",
+    "opt-in full audit retains all events with identical business results",
+    "standalone dates selection respects default concise audit and full switch",
+    "preflight reports output parts before generating over8000000cells",
+    "tiny nonzero numeric literal exports as exact text instead of underflowing",
+    "offline no source changes or network or uncaught errors"
+  ],
+  "failed": [],
+  "errors": [],
+  "htmlSha256": "ba1ddbc0054a0e07f2a8d8fc4aea5b158389a801e332ab3a1d5956b228381c8a",
+  "sourceHashesUnchanged": true
+}

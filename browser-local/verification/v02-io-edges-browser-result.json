@@ -1,0 +1,17 @@
+{
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Edg/158.0.4370.61",
+    "revision": "@933a6f1fcbadb6aa7d2048f66b7228145e38e68d",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0",
+    "jsVersion": "15.8.13.5"
+  },
+  "passed": [
+    "1904 calendar month and leading-dot dates retain days; elapsed is not rebased"
+  ],
+  "failed": [],
+  "errors": [],
+  "requests": [
+    "file:///ExcelWorkbench-Local.html"
+  ]
+}
