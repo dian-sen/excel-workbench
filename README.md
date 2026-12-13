@@ -1,6 +1,6 @@
 # ExcelWorkbench · Excel 查重与合并
 
-**当前发布：v2.5.1（程序文件版本 2.5.1.0）** · Windows 桌面应用 · 离线运行
+**当前发布：桌面版 v2.5.1（程序文件版本 2.5.1.0）· 网页版 v0.4.1** · 均为离线运行
 
 ExcelWorkbench 用于 Excel 数据查重、按顺序合并表格，以及按匹配列从多个来源表回填目标表。程序采用 C# 5、Windows Forms 和 .NET Framework 4.6，不依赖 Microsoft Office、ACE/OLE DB、Excel COM 或浏览器。
 
@@ -15,7 +15,9 @@ ExcelWorkbench 用于 Excel 数据查重、按顺序合并表格，以及按匹�
 
 两种包包含相同的已编译程序、配置和四个 DLL。**不含安装器 ≠ 无需 .NET**：所有版本都需要系统已安装兼容的完整 .NET Framework 4.6+。含安装器版也不会自动安装运行时，更不能解除云桌面的 EXE 白名单限制。
 
-> 受限云桌面无法安装 EXE 时，仓库另含**离线浏览器版 v0.4.1**：只需一个 HTML，用 Chrome/Edge 打开即可查重、合并、回填和日期整理，不安装、不联网、不上传工作簿。见 [浏览器版说明](browser-local/README.md) 与 [v0.4.1 验证记录](browser-local/VERIFICATION-v0.4.1.md)。
+> 受限云桌面无法安装 EXE 时，可改用**离线浏览器版 v0.4.1**：只需一个 HTML，用 Chrome/Edge 打开即可查重、合并、回填和日期整理，不安装、不联网、不上传工作簿。
+>
+> [下载网页版 ZIP（117,550 字节）](https://github.com/dian-sen/excel-workbench/releases/download/v0.4.1/ExcelWorkbench-web-v0.4.1.zip) · [v0.4.1 发布页](https://github.com/dian-sen/excel-workbench/releases/tag/v0.4.1) · 也可直接打开仓库中的 [ExcelWorkbench-Local.html](browser-local/ExcelWorkbench-Local.html)。ZIP 的 SHA256 为 `601b13eaa70b90f57d867adc7bbb57dbca60868feb5253b24712fdc5b913db9e`；使用规则与容量见 [修复说明](browser-local/CHANGELOG-v0.4.1.md)，验证见 [验证记录](browser-local/VERIFICATION-v0.4.1.md)。
 
 开发者可从[仓库源码和资源](https://github.com/dian-sen/excel-workbench/tree/main)浏览，或下载[GitHub 自动生成的 main 源码归档](https://github.com/dian-sen/excel-workbench/archive/refs/heads/main.zip)。归档含完整源码、离线依赖和运行时资源，不是已编译程序；解压后可按根目录 SHA256SUMS 核对文件。
 
