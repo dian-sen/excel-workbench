@@ -1,5 +1,7 @@
 # ExcelWorkbench 浏览器本地版 v0.4.1
 
+**[下载网页版 ZIP（v0.4.1）](https://github.com/dian-sen/excel-workbench/releases/download/v0.4.1/ExcelWorkbench-web-v0.4.1.zip)** · [查看发布说明](https://github.com/dian-sen/excel-workbench/releases/tag/v0.4.1)
+
 离线处理普通、未加密的 xlsx：日期转换、列数据整理、多来源回填、两表/同表查重、不同列数顺序合并。原文件只读，结果下载为新的工作簿。
 
 **当前 v0.4.1**：核对明细默认只保留问题样例（整次任务硬上限 1,000 条），并提高合并/查重/回填/日期/两列处理与导出的容量。原 v0.4 已有日期多列同时处理，以及合并后在内存中接续日期、两列补齐、查重；可勾选单项或多项并调整顺序，统一预览和导出，全局空值规则适用于所有功能。页面右上角“帮助”是完整内置离线文档。v0.4.1 规则与容量见 [修复说明](CHANGELOG-v0.4.1.md)，验证见 [验证记录](VERIFICATION-v0.4.1.md)；v0.4 历史说明见 [v0.4 操作说明](CHANGELOG-v0.4.md)。
