@@ -114,3 +114,11 @@ v0.4.1 的实际检查、12 万行连续处理与 33 组浏览器验收见 [VERI
 源码保留在同目录；可重复验证脚本在 verification 目录。原 v0.1 的发布 ZIP 保留不改。本版单文件用本地 [build-standalone.js](verification/build-standalone.js) 生成。
 
 运行时 JSZip 3.10.1 按 MIT 许可使用，见 [许可](vendor/LICENSE-jszip.txt) 和 [第三方说明](THIRD-PARTY-NOTICES.md)。Acorn 仅用于开发检查，见 [许可](verification/LICENSE-acorn.txt)。附带的示例均为合成数据。
+
+## 网页版在线地址
+
+这个目录已经由 GitHub Actions 自动发布为在线网页版：
+
+- 在线地址：https://dian-sen.github.io/excel-workbench/
+- 项目地址：https://github.com/dian-sen/excel-workbench
+- 本目录任何改动推送到 main 后，流水线自动重建并上线，不需要手动推送 gh-pages。
