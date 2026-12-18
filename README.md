@@ -122,3 +122,14 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\scripts\build.ps1 -Ski
 ## 许可
 
 项目尚未选择项目级开源许可证。公开托管不另行授予通用的代码修改、分发或商用许可；相关权利由权利人保留。[第三方许可目录](vendor/licenses/)及各 NuGet 包内许可证适用于对应组件。微软 .NET Framework 安装器受其微软条款约束，不适用第三方库的 MIT 许可证。原始组件及许可说明均保留。
+
+## 网页版在线地址与自动部署
+
+- 在线使用：https://dian-sen.github.io/excel-workbench/ （GitHub Pages 免费静态托管）
+- 项目地址：https://github.com/dian-sen/excel-workbench
+- 构建来源：本仓库 main 分支的 browser-local/ 目录
+- 自动部署：.github/workflows/pages.yml。browser-local/ 或 .github/pages/ 有改动并推送到 main 后，自动执行 构建 → 校验 → 部署，不需要手动推送 gh-pages。
+- 构建脚本：.github/pages/build-site.mjs（把 browser-local/ 的静态文件拷到 _site，并注入项目地址标注与 .nojekyll，功能代码零改动）
+- 部署校验：.github/pages/verify-site.mjs（标注齐全、引用资源存在、HTML 标签配平，任一不通过就终止部署）
+
+页面内的项目地址标注共 4 处：顶栏按钮、首屏横幅、页脚链接、帮助折叠区说明。
